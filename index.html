@@ -1,0 +1,2691 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>YOZ BALI WATERSPORT — Pusat Wisata Bahari No. 1 di Bali Selatan</title>
+  <meta name="description" content="Operator resmi aktivitas wisata bahari dan paket watersport murah di Tanjung Benoa, Nusa Dua, Bali. 15+ Paket Hemat & 11 Wahana Seru dengan harga spesial online." />
+
+  <!-- Google Fonts: Playfair Display, Caveat, & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+
+  <!-- Custom Tailwind Theme Configuration -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            forest: {
+              DEFAULT: '#082425',
+              light: '#0E3638',
+              dark: '#051819',
+            },
+            limebrand: {
+              DEFAULT: '#9EE267',
+              hover: '#89D150',
+              dark: '#5A9338',
+            },
+            mintbg: '#F7FAF9',
+          },
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            script: ['"Caveat"', 'cursive'],
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+          },
+          boxShadow: {
+            'soft-xl': '0 20px 45px -15px rgba(8, 36, 37, 0.14)',
+            'glow-lime': '0 10px 25px -5px rgba(158, 226, 103, 0.4)',
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    /* Custom Scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #082425;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #234E50;
+      border-radius: 9999px;
+    }
+    ::-webkit-scrollbar-thumb:hover {
+      background: #9EE267;
+    }
+
+    /* Hero Left-to-Right Editorial Gradient */
+    .hero-overlay {
+      background: linear-gradient(95deg, rgba(8, 36, 37, 0.94) 0%, rgba(8, 36, 37, 0.76) 52%, rgba(8, 36, 37, 0.28) 100%);
+    }
+
+    @media (max-width: 768px) {
+      .hero-overlay {
+        background: linear-gradient(180deg, rgba(8, 36, 37, 0.82) 0%, rgba(8, 36, 37, 0.88) 65%, rgba(8, 36, 37, 0.97) 100%);
+      }
+    }
+
+    /* Modal Backdrop Animation */
+    .modal-enter {
+      animation: modalFadeIn 0.25s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+    @keyframes modalFadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(12px) scale(0.98);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+      }
+    }
+  </style>
+</head>
+<body class="font-sans text-[#082425] bg-white antialiased selection:bg-[#9EE267] selection:text-[#082425] overflow-x-hidden">
+
+  <!-- ===================================================================== -->
+  <!-- 1. STICKY RESPONSIVE HEADER & NAVIGATION                              -->
+  <!-- ===================================================================== -->
+  <header id="main-navbar" class="fixed top-0 left-0 right-0 z-50 transition-all duration-300 bg-transparent py-4">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between">
+        
+        <!-- Brand Logo -->
+        <a href="#home" class="flex items-center gap-3 group focus:outline-none">
+          <div class="w-10 h-10 sm:w-11 sm:h-11 rounded-xl bg-white/10 backdrop-blur-md border border-white/20 flex items-center justify-center group-hover:border-[#9EE267] transition-colors">
+            <svg class="w-7 h-7" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <path d="M5 25L14 11L21 21L26 14L35 25H5Z" fill="#9EE267"/>
+              <path d="M14 11L17.5 16L14 18L11.5 15L14 11Z" fill="#FFFFFF"/>
+              <path d="M4 29C8 26.5 12 31.5 16 29C20 26.5 24 31.5 28 29C32 26.5 34 29.5 36 28.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+              <path d="M7 34C11 32 14 35.5 18 34C22 32 26 35.5 30 34C32 33 33.5 33.5 34.5 33.5" stroke="#9EE267" stroke-width="2" stroke-linecap="round"/>
+            </svg>
+          </div>
+          <div class="flex flex-col">
+            <span class="font-serif font-bold text-white text-base sm:text-lg tracking-wide leading-none">YOZ BALI WATERSPORT</span>
+            <span class="text-[10px] sm:text-[11px] font-semibold tracking-[0.22em] text-[#9EE267] uppercase mt-1">TANJUNG BENOA &bull; BALI</span>
+          </div>
+        </a>
+
+        <!-- Desktop Menu Links -->
+        <nav class="hidden lg:flex items-center gap-7 text-sm font-medium text-white/90">
+          <a href="#home" class="hover:text-[#9EE267] transition-colors py-1">Home</a>
+          <a href="#paket-watersport" class="hover:text-[#9EE267] transition-colors py-1">Paket Watersport</a>
+          <a href="#watersport-satuan" class="hover:text-[#9EE267] transition-colors py-1">Watersport Satuan</a>
+          <a href="#tentang-kami" class="hover:text-[#9EE267] transition-colors py-1">Tentang Kami</a>
+          <a href="#faq" class="hover:text-[#9EE267] transition-colors py-1">FAQ</a>
+        </nav>
+
+        <!-- Right Action Controls -->
+        <div class="flex items-center gap-2 sm:gap-3">
+          <!-- Instant Search Trigger -->
+          <button onclick="openSearchModal()" aria-label="Cari paket atau wahana watersport" class="w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 flex items-center justify-center text-white transition-all">
+            <i data-lucide="search" class="w-4 h-4"></i>
+          </button>
+
+          <!-- Session Wishlist / Pilihan Wahana Trigger -->
+          <button onclick="openWishlistModal()" aria-label="Daftar Wahana Favorit" class="relative w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 flex items-center justify-center text-white transition-all">
+            <i data-lucide="heart" class="w-4 h-4"></i>
+            <span id="wishlist-badge" class="hidden absolute -top-1 -right-1 w-5 h-5 rounded-full bg-[#9EE267] text-[#082425] text-[11px] font-bold flex items-center justify-center shadow">0</span>
+          </button>
+
+          <!-- Primary CTA Pill -->
+          <button onclick="openDirectWhatsApp('Halo YOZ BALI WATERSPORT! Saya ingin konsultasi & booking aktivitas watersport di Tanjung Benoa.')" class="hidden sm:inline-flex items-center gap-2 bg-[#9EE267] hover:bg-[#89D150] text-[#082425] font-bold text-xs sm:text-sm px-5 py-2.5 rounded-full transition-all shadow-glow-lime">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Booking WA</span>
+          </button>
+
+          <!-- Mobile Hamburger Button -->
+          <button onclick="toggleMobileMenu()" aria-label="Buka Menu" class="lg:hidden w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 border border-white/15 flex items-center justify-center text-white">
+            <i data-lucide="menu" class="w-5 h-5"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div id="mobile-drawer" class="hidden lg:hidden fixed inset-0 z-50 bg-[#082425]/98 backdrop-blur-xl flex flex-col justify-between p-6">
+      <div>
+        <div class="flex items-center justify-between pb-6 border-b border-white/15">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-[#9EE267]/15 border border-[#9EE267]/40 flex items-center justify-center">
+              <i data-lucide="waves" class="w-5 h-5 text-[#9EE267]"></i>
+            </div>
+            <div>
+              <p class="font-serif font-bold text-white text-base">YOZ BALI WATERSPORT</p>
+              <p class="text-[10px] tracking-[0.2em] text-[#9EE267] uppercase">TANJUNG BENOA &bull; BALI</p>
+            </div>
+          </div>
+          <button onclick="toggleMobileMenu()" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center text-white">
+            <i data-lucide="x" class="w-5 h-5"></i>
+          </button>
+        </div>
+
+        <nav class="flex flex-col gap-4 mt-8 text-lg font-medium text-white">
+          <a href="#home" onclick="toggleMobileMenu()" class="py-2 border-b border-white/10 hover:text-[#9EE267]">Home</a>
+          <a href="#paket-watersport" onclick="toggleMobileMenu()" class="py-2 border-b border-white/10 hover:text-[#9EE267]">Paket Watersport (15)</a>
+          <a href="#watersport-satuan" onclick="toggleMobileMenu()" class="py-2 border-b border-white/10 hover:text-[#9EE267]">Watersport Satuan (11)</a>
+          <a href="#tentang-kami" onclick="toggleMobileMenu()" class="py-2 border-b border-white/10 hover:text-[#9EE267]">Tentang Kami</a>
+          <a href="#faq" onclick="toggleMobileMenu()" class="py-2 hover:text-[#9EE267]">FAQ &amp; Ketentuan</a>
+        </nav>
+      </div>
+
+      <div class="pt-6 border-t border-white/15 space-y-3">
+        <button onclick="toggleMobileMenu(); openDirectWhatsApp('Halo YOZ BALI WATERSPORT! Saya ingin booking watersport online.');" class="w-full flex items-center justify-center gap-2 bg-[#9EE267] text-[#082425] font-bold py-3.5 rounded-full">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>Booking WA Sekarang</span>
+        </button>
+        <p class="text-center text-xs text-white/60">Tanjung Benoa, Bali &bull; Buka 09.00 – 16.00 WITA</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================================================================== -->
+  <!-- 2. HERO SECTION (FULL-BLEED DARK TROPICAL)                            -->
+  <!-- ===================================================================== -->
+  <section id="home" class="relative min-h-[92vh] lg:min-h-screen flex items-center pt-24 pb-16 overflow-hidden bg-[#082425]">
+    <!-- Background High-Res Watersport Image -->
+    <img
+      id="hero-bg-img"
+      src="https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1920&q=85"
+      onerror="this.src='https://placehold.co/1920x1080/082425/9EE267?text=YOZ+BALI+WATERSPORT'"
+      alt="Aktivitas Watersport Tanjung Benoa Bali"
+      class="absolute inset-0 w-full h-full object-cover object-center scale-105"
+    />
+    <!-- Editorial Dark Overlay -->
+    <div class="absolute inset-0 hero-overlay"></div>
+
+    <!-- Main Hero Container -->
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+      <div class="max-w-2xl">
+        <!-- Eyebrow -->
+        <p class="text-xs sm:text-sm font-semibold tracking-[0.22em] text-[#9EE267] uppercase mb-4 flex items-center gap-2">
+          <span class="w-8 h-[1.5px] bg-[#9EE267]"></span>
+          <span id="hero-eyebrow">PUSAT WISATA BAHARI NO. 1 DI BALI SELATAN</span>
+        </p>
+
+        <!-- Display Headline -->
+        <h1 class="font-serif font-bold text-white text-4xl sm:text-6xl lg:text-7xl leading-[1.08] tracking-tight">
+          <span id="hero-title-1">YOZ BALI</span>
+          <span id="hero-title-script" class="block font-script text-[#9EE267] text-6xl sm:text-7xl lg:text-8xl font-bold -my-1 sm:-my-2 transform -rotate-2">
+            Watersport
+          </span>
+          <span id="hero-title-2">Tanjung Benoa</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p id="hero-subtitle" class="mt-6 text-base sm:text-lg text-[#C4D4D4] leading-relaxed max-w-xl">
+          Nikmati pengalaman liburan yang seru dan tak terlupakan bersama kami di Tanjung Benoa, Bali! Kami menghadirkan berbagai aktivitas Watersport yang menyenangkan dan penuh adrenalin.
+        </p>
+
+        <!-- CTA Pill Buttons -->
+        <div class="mt-8 flex flex-wrap items-center gap-4">
+          <a href="#paket-watersport" class="inline-flex items-center gap-2.5 bg-[#9EE267] hover:bg-[#89D150] text-[#082425] font-bold text-sm sm:text-base px-7 py-3.5 rounded-full transition-all shadow-glow-lime">
+            <i data-lucide="sparkles" class="w-4 h-4"></i>
+            <span>Lihat Paket Hemat</span>
+            <i data-lucide="arrow-right" class="w-4 h-4"></i>
+          </a>
+          <button onclick="openDirectWhatsApp('Halo YOZ BALI WATERSPORT! Saya ingin konsultasi gratis mengenai paket dan harga watersport di Tanjung Benoa.')" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 backdrop-blur-md text-white border border-white/25 font-semibold text-sm sm:text-base px-7 py-3.5 rounded-full transition-all">
+            <i data-lucide="message-circle" class="w-4 h-4 text-[#9EE267]"></i>
+            <span>Konsultasi Gratis</span>
+          </button>
+        </div>
+
+        <!-- 3 Stats Row -->
+        <div class="mt-10 pt-6 border-t border-white/15 grid grid-cols-3 gap-4 max-w-md">
+          <div>
+            <p id="hero-stat-1-val" class="font-serif font-bold text-white text-2xl sm:text-3xl">15+</p>
+            <p id="hero-stat-1-label" class="text-xs text-[#C4D4D4]">Paket Hemat</p>
+          </div>
+          <div>
+            <p id="hero-stat-2-val" class="font-serif font-bold text-[#9EE267] text-2xl sm:text-3xl">11+</p>
+            <p id="hero-stat-2-label" class="text-xs text-[#C4D4D4]">Wahana Seru</p>
+          </div>
+          <div>
+            <p id="hero-stat-3-val" class="font-serif font-bold text-white text-2xl sm:text-3xl">100%</p>
+            <p id="hero-stat-3-label" class="text-xs text-[#C4D4D4]">Asuransi Peserta</p>
+          </div>
+        </div>
+
+        <!-- Free Shuttle Pill Highlight -->
+        <div class="mt-6 inline-flex items-center gap-2.5 bg-[#0E3638]/90 backdrop-blur-md border border-[#9EE267]/40 px-4 py-2.5 rounded-2xl text-xs text-white">
+          <i data-lucide="car" class="w-4 h-4 text-[#9EE267] shrink-0"></i>
+          <span id="hero-shuttle-text"><strong class="text-[#9EE267]">Gratis Antar Jemput:</strong> Area Tanjung Benoa, Nusa Dua, Kuta, Jimbaran, Sanur (Min. 2 org)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Tilted Calligraphy Watermark Bottom Right -->
+    <div class="hidden md:block absolute bottom-10 right-10 lg:right-16 z-10 pointer-events-none select-none transform -rotate-12 text-right">
+      <p id="hero-watermark-1" class="font-script text-3xl lg:text-4xl text-white/90 leading-none drop-shadow">Promo Diskon Online</p>
+      <p id="hero-watermark-2" class="font-script text-3xl lg:text-4xl text-[#9EE267] leading-none mt-1 drop-shadow">Hingga 50%</p>
+      <div class="w-28 h-[2px] bg-[#9EE267]/70 rounded-full ml-auto mt-1"></div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 3. PAKET WATERSPORT HEMAT (15 PAKET LENGKAP - DARK #082425)           -->
+  <!-- ===================================================================== -->
+  <section id="paket-watersport" class="relative bg-[#082425] py-20 lg:py-24 overflow-hidden">
+    <!-- Subtle Tropical Leaf Watermark -->
+    <svg class="absolute -top-10 -left-16 w-80 h-80 text-white/[0.03] pointer-events-none" viewBox="0 0 200 200" fill="currentColor">
+      <path d="M10,190 C40,120 90,60 190,10 C150,70 110,130 10,190 Z" />
+      <path d="M30,180 C70,130 120,90 185,55 C140,105 90,145 30,180 Z" />
+    </svg>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Header Row -->
+      <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-6 mb-10">
+        <div class="lg:max-w-2xl">
+          <p class="text-xs font-semibold tracking-[0.22em] text-[#9EE267] uppercase mb-2 flex items-center gap-2">
+            <span class="w-6 h-[1.5px] bg-[#9EE267]"></span>
+            <span id="pkg-section-eyebrow">PROMO DISKON ONLINE HINGGA 50%</span>
+          </p>
+          <h2 id="pkg-section-title" class="font-serif font-bold text-white text-3xl sm:text-4xl lg:text-5xl leading-tight">
+            Paket Yoz Bali Watersport
+          </h2>
+          <p id="pkg-section-desc" class="mt-3 text-sm sm:text-base text-[#C4D4D4] leading-relaxed">
+            Paket hemat Watersport Tanjung Benoa terdiri dari kombinasi 3 hingga 4 jenis wahana permainan favorit. Harga sudah termasuk peralatan lengkap, instruktur, loker, asuransi, dan gratis antar-jemput (min. 2 orang).
+          </p>
+        </div>
+
+        <!-- Public Package Search Only -->
+        <div class="relative w-full lg:w-80">
+          <i data-lucide="search" class="w-4 h-4 text-[#9EE267] absolute left-4 top-1/2 -translate-y-1/2"></i>
+          <input
+            type="text"
+            id="package-search-input"
+            oninput="handlePackageSearch(this.value)"
+            placeholder="Cari wahana di dalam paket..."
+            class="w-full pl-11 pr-4 py-3 rounded-full bg-white/10 border border-white/20 text-sm text-white placeholder-white/50 focus:outline-none focus:border-[#9EE267]"
+          />
+        </div>
+      </div>
+
+      <!-- Filter Tabs for 15 Packages -->
+      <div class="flex flex-wrap items-center gap-2.5 mb-10">
+        <button onclick="filterPackages('All')" data-pkg-filter="All" class="pkg-filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-[#9EE267] text-[#082425] transition-all">
+          Semua Paket (<span id="pkg-count-label">15</span>)
+        </button>
+        <button onclick="filterPackages('Populer')" data-pkg-filter="Populer" class="pkg-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition-all">
+          Terlaris &amp; Populer
+        </button>
+        <button onclick="filterPackages('Keluarga')" data-pkg-filter="Keluarga" class="pkg-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition-all">
+          Favorit Keluarga &amp; Anak
+        </button>
+        <button onclick="filterPackages('Adrenalin')" data-pkg-filter="Adrenalin" class="pkg-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition-all">
+          Adrenalin &amp; Diving
+        </button>
+        <button onclick="filterPackages('Hemat')" data-pkg-filter="Hemat" class="pkg-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition-all">
+          Super Hemat (&le; Rp350rb)
+        </button>
+      </div>
+
+      <!-- 15 Packages Grid -->
+      <div id="packages-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 4. WATERSPORT SATUAN (11 WAHANA AKTIVITAS - LIGHT #F7FAF9)            -->
+  <!-- ===================================================================== -->
+  <section id="watersport-satuan" class="relative bg-[#F7FAF9] py-20 lg:py-24 overflow-hidden">
+    <!-- Decorative Palm Fronds Top Left & Top Right -->
+    <svg class="absolute -top-6 -left-8 w-52 sm:w-72 h-52 sm:h-72 text-[#082425]/[0.07] pointer-events-none" viewBox="0 0 240 240" fill="currentColor">
+      <path d="M0,0 C80,20 150,70 210,150 C145,105 80,65 0,40 Z"/>
+      <path d="M0,25 C70,55 130,105 175,185 C120,130 65,85 0,65 Z"/>
+      <path d="M0,55 C55,90 100,140 130,215 C90,155 45,110 0,90 Z"/>
+      <path d="M25,0 C105,10 175,45 235,110 C170,70 105,40 25,20 Z"/>
+    </svg>
+    <svg class="absolute -top-6 -right-8 w-52 sm:w-72 h-52 sm:h-72 text-[#082425]/[0.07] pointer-events-none transform scale-x-[-1]" viewBox="0 0 240 240" fill="currentColor">
+      <path d="M0,0 C80,20 150,70 210,150 C145,105 80,65 0,40 Z"/>
+      <path d="M0,25 C70,55 130,105 175,185 C120,130 65,85 0,65 Z"/>
+      <path d="M0,55 C55,90 100,140 130,215 C90,155 45,110 0,90 Z"/>
+      <path d="M25,0 C105,10 175,45 235,110 C170,70 105,40 25,20 Z"/>
+    </svg>
+
+    <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <!-- Centered Editorial Header -->
+      <div class="text-center max-w-2xl mx-auto mb-10">
+        <p class="text-xs font-semibold tracking-[0.22em] text-[#5A9338] uppercase mb-2 flex items-center justify-center gap-3">
+          <span class="w-8 h-[1.5px] bg-[#5A9338]"></span>
+          <span id="single-section-eyebrow">PILIH PERMAINAN FAVORIT ANDA</span>
+          <span class="w-8 h-[1.5px] bg-[#5A9338]"></span>
+        </p>
+        <h2 class="font-serif font-bold text-[#082425] text-3xl sm:text-4xl lg:text-5xl leading-tight">
+          <span id="single-section-title">Wahana Aktivitas</span>
+          <span id="single-section-script" class="block font-script text-[#5A9338] text-4xl sm:text-5xl lg:text-6xl font-bold mt-1">
+            Watersport Satuan
+          </span>
+        </h2>
+        <p id="single-section-desc" class="mt-4 text-sm sm:text-base text-[#4A5D5E]">
+          Selain paket kombinasi, kami juga menyediakan 11 jenis kegiatan watersport satuan yang dapat Anda pilih sesuai selera. Harga satuan sudah termasuk peralatan &amp; asuransi.
+        </p>
+      </div>
+
+      <!-- Filter Tabs for 11 Single Rides -->
+      <div class="flex flex-wrap items-center justify-center gap-2.5 mb-12">
+        <button onclick="filterSingles('All')" data-single-filter="All" class="single-filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-[#082425] text-white transition-all">
+          Semua Wahana (<span id="single-count-label">11</span>)
+        </button>
+        <button onclick="filterSingles('Udara & Kecepatan')" data-single-filter="Udara & Kecepatan" class="single-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-[#082425] hover:bg-slate-100 transition-all">
+          Udara &amp; Kecepatan
+        </button>
+        <button onclick="filterSingles('Bawah Laut')" data-single-filter="Bawah Laut" class="single-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-[#082425] hover:bg-slate-100 transition-all">
+          Bawah Laut &amp; Snorkeling
+        </button>
+        <button onclick="filterSingles('Seru Berkelompok')" data-single-filter="Seru Berkelompok" class="single-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-[#082425] hover:bg-slate-100 transition-all">
+          Seru Berkelompok &amp; Keluarga
+        </button>
+      </div>
+
+      <!-- 11 Single Watersport Cards Grid -->
+      <div id="singles-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 6. TENTANG YOZ BALI WATERSPORT & KENAPA MEMILIH KAMI (WHITE #FFFFFF)  -->
+  <!-- ===================================================================== -->
+  <section id="tentang-kami" class="bg-white py-20 lg:py-24">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- About Two-Column Layout -->
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center mb-16">
+        <!-- Left Photo Collage -->
+        <div class="lg:col-span-6">
+          <div class="grid grid-cols-12 gap-4 items-center">
+            <div class="col-span-7">
+              <img
+                id="about-img-1"
+                src="https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=800&q=80"
+                onerror="this.src='https://placehold.co/600x750/082425/9EE267?text=YOZ+BALI+WATERSPORT'"
+                alt="Aktivitas laut Tanjung Benoa Bali"
+                class="w-full h-80 sm:h-96 object-cover rounded-2xl shadow-soft-xl"
+              />
+            </div>
+            <div class="col-span-5 space-y-4">
+              <img
+                id="about-img-2"
+                src="https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?auto=format&fit=crop&w=600&q=80"
+                onerror="this.src='https://placehold.co/500x400/082425/9EE267?text=SNORKELING'"
+                alt="Snorkeling dan keindahan laut Bali"
+                class="w-full h-44 sm:h-52 object-cover rounded-2xl shadow-lg"
+              />
+              <div class="bg-[#082425] text-white p-5 rounded-2xl shadow-lg">
+                <p id="about-badge-title" class="font-script text-3xl text-[#9EE267] leading-none">15 Paket &amp; 11 Wahana</p>
+                <p id="about-badge-desc" class="text-xs text-[#C4D4D4] mt-1.5">Operator resmi aktivitas wisata bahari di Pantai Tanjung Benoa, Bali Selatan.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Right Editorial Story -->
+        <div class="lg:col-span-6">
+          <p class="text-xs font-semibold tracking-[0.22em] text-[#5A9338] uppercase mb-2 flex items-center gap-2">
+            <span class="w-6 h-[1.5px] bg-[#5A9338]"></span>
+            <span id="about-eyebrow">TENTANG YOZ BALI WATERSPORT</span>
+          </p>
+          <h2 id="about-title" class="font-serif font-bold text-[#082425] text-3xl sm:text-4xl leading-tight">
+            Surga Tropis Aktivitas Wisata Bahari di Bali Selatan
+          </h2>
+          <p id="about-p1" class="mt-4 text-sm sm:text-base text-[#4A5D5E] leading-relaxed">
+            Yoz Bali Watersport hadir memberikan layanan wisata air terbaik di Pantai Tanjung Benoa, Bali Selatan. Kami menawarkan 11 Jenis Wahana Watersport serta 15 Paket Kombinasi Hemat yang dirancang khusus untuk liburan seru bersama keluarga, pasangan, maupun rombongan kantor.
+          </p>
+          <p id="about-p2" class="mt-3 text-sm sm:text-base text-[#4A5D5E] leading-relaxed">
+            Peralatan keselamatan standar internasional dan instruktur profesional berpengalaman siap mendampingi setiap aktivitas Anda di atas maupun di bawah air.
+          </p>
+
+          <div class="mt-8 flex flex-wrap gap-3">
+            <a href="#paket-watersport" class="inline-flex items-center gap-2 bg-[#082425] hover:bg-[#0E3638] text-white font-semibold text-sm px-7 py-3.5 rounded-full transition-all">
+              <span>Pilih Paket Hemat</span>
+              <i data-lucide="arrow-right" class="w-4 h-4 text-[#9EE267]"></i>
+            </a>
+            <a href="#watersport-satuan" class="inline-flex items-center gap-2 bg-[#F7FAF9] hover:bg-slate-200 text-[#082425] border border-slate-200 font-semibold text-sm px-6 py-3.5 rounded-full transition-all">
+              <span>Lihat Wahana Satuan</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Kenapa Memilih Kami (4 Cards Rendered Dynamically) -->
+      <div class="pt-12 border-t border-slate-200">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <p class="text-xs font-semibold tracking-[0.22em] text-[#5A9338] uppercase mb-2">KEUNGGULAN LAYANAN</p>
+          <h3 class="font-serif font-bold text-[#082425] text-2xl sm:text-3xl">Kenapa Memilih Kami?</h3>
+        </div>
+
+        <div id="why-choose-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Rendered dynamically by JS -->
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. PEMESANAN ONLINE WHATSAPP BANNER (DARK #082425)                    -->
+  <!-- ===================================================================== -->
+  <section class="relative bg-[#082425] py-14 border-y border-white/10 overflow-hidden">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="bg-[#0E3638]/90 border border-[#9EE267]/30 rounded-2xl p-7 sm:p-10 flex flex-col lg:flex-row items-center justify-between gap-6">
+        <div class="flex items-start sm:items-center gap-4 max-w-2xl">
+          <div class="w-14 h-14 rounded-2xl bg-[#9EE267]/15 border border-[#9EE267]/40 flex items-center justify-center text-[#9EE267] shrink-0">
+            <i data-lucide="headset" class="w-7 h-7"></i>
+          </div>
+          <div>
+            <p class="font-script text-2xl sm:text-3xl text-[#9EE267] leading-none">Reservasi Cepat &amp; Mudah</p>
+            <h3 class="font-serif font-bold text-white text-xl sm:text-2xl mt-1">
+              Pemesanan Aktivitas Watersport di Tanjung Benoa Secara Online
+            </h3>
+            <p class="text-xs sm:text-sm text-[#C4D4D4] mt-1.5 leading-relaxed">
+              Dapatkan harga spesial online tanpa biaya tersembunyi! Hubungi tim reservasi kami via WhatsApp untuk jadwal penjemputan atau kustomisasi paket grup.
+            </p>
+          </div>
+        </div>
+
+        <button onclick="openDirectWhatsApp('Halo YOZ BALI WATERSPORT! Saya ingin reservasi jadwal penjemputan dan paket watersport online.')" class="inline-flex items-center gap-2.5 bg-[#9EE267] hover:bg-[#89D150] text-[#082425] font-bold text-xs sm:text-sm px-7 py-4 rounded-full shadow-glow-lime transition-all shrink-0">
+          <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>WhatsApp Kami Sekarang</span>
+        </button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 7. INFORMASI & KETENTUAN — FAQ ACCORDION (LIGHT #F7FAF9)              -->
+  <!-- ===================================================================== -->
+  <section id="faq" class="bg-[#F7FAF9] py-20 lg:py-24">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-12">
+        <p class="text-xs font-semibold tracking-[0.22em] text-[#5A9338] uppercase mb-2 flex items-center justify-center gap-3">
+          <span class="w-8 h-[1.5px] bg-[#5A9338]"></span>
+          <span>INFORMASI &amp; KETENTUAN</span>
+          <span class="w-8 h-[1.5px] bg-[#5A9338]"></span>
+        </p>
+        <h2 class="font-serif font-bold text-[#082425] text-3xl sm:text-4xl">
+          Pertanyaan yang Sering Diajukan (FAQ)
+        </h2>
+        <p class="mt-3 text-xs sm:text-sm text-[#4A5D5E]">
+          Informasi penting seputar layanan gratis antar jemput, waktu bermain terbaik, metode pembayaran, dan perlengkapan peserta.
+        </p>
+      </div>
+
+      <div id="faq-container" class="space-y-3.5">
+        <!-- Rendered dynamically by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 8. FOOTER & CTA AKHIR (DARK #082425)                                  -->
+  <!-- ===================================================================== -->
+  <footer id="contact" class="bg-[#082425] text-white pt-16 pb-8 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      
+      <!-- Top Conversion CTA Card inside Footer -->
+      <div class="bg-[#0E3638] border border-white/15 rounded-2xl p-7 sm:p-10 mb-14 flex flex-col lg:flex-row items-center justify-between gap-6 text-center lg:text-left">
+        <div class="max-w-2xl">
+          <p id="footer-cta-script" class="font-script text-3xl text-[#9EE267]">Liburan Seru di Tanjung Benoa</p>
+          <h3 id="footer-cta-title" class="font-serif font-bold text-2xl sm:text-3xl text-white mt-1">
+            Rasakan Sensasi Bermain Watersport yang Berbeda di Bali Bersama Kami!
+          </h3>
+          <p id="footer-cta-desc" class="mt-2 text-xs sm:text-sm text-[#C4D4D4]">
+            Booking secara online untuk kegiatan watersport yang Anda sukai bersama keluarga &amp; sahabat sekarang juga.
+          </p>
+        </div>
+        <button onclick="openDirectWhatsApp('Halo YOZ BALI WATERSPORT! Saya ingin pesan watersport online sekarang.')" class="inline-flex items-center gap-2 bg-[#9EE267] hover:bg-[#89D150] text-[#082425] font-bold text-sm px-8 py-4 rounded-full shadow-glow-lime transition-all shrink-0">
+          <span>Pesan Sekarang !</span>
+          <i data-lucide="arrow-right" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <!-- Footer Columns -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-12 gap-10 pb-12 border-b border-white/15">
+        
+        <!-- Column 1: Brand Identity -->
+        <div class="lg:col-span-5 space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-white/10 border border-white/20 flex items-center justify-center">
+              <svg class="w-6 h-6" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                <path d="M5 25L14 11L21 21L26 14L35 25H5Z" fill="#9EE267"/>
+                <path d="M4 29C8 26.5 12 31.5 16 29C20 26.5 24 31.5 28 29C32 26.5 34 29.5 36 28.5" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round"/>
+              </svg>
+            </div>
+            <div>
+              <p class="font-serif font-bold text-white text-lg leading-none">YOZ BALI WATERSPORT</p>
+              <p class="text-[10px] font-semibold tracking-[0.22em] text-[#9EE267] uppercase mt-1">TANJUNG BENOA &bull; BALI</p>
+            </div>
+          </div>
+
+          <p id="footer-desc" class="text-xs sm:text-sm text-[#C4D4D4] leading-relaxed max-w-md">
+            Operator resmi aktivitas wisata bahari dan paket watersport murah di Tanjung Benoa, Nusa Dua, Bali. Mengutamakan keselamatan, kenyamanan, dan kepuasan liburan Anda.
+          </p>
+
+          <div class="space-y-2 pt-1 text-xs sm:text-sm text-[#C4D4D4]">
+            <p class="flex items-start gap-2.5">
+              <i data-lucide="map-pin" class="w-4 h-4 text-[#9EE267] shrink-0 mt-0.5"></i>
+              <span id="footer-address">Jl. Pratama, Tanjung Benoa, Kec. Kuta Sel., Kabupaten Badung, Bali</span>
+            </p>
+            <p class="flex items-center gap-2.5">
+              <i data-lucide="phone" class="w-4 h-4 text-[#9EE267] shrink-0"></i>
+              <button onclick="openDirectWhatsApp('Halo YOZ BALI WATERSPORT! Saya ingin info & booking watersport di Tanjung Benoa.')" class="hover:text-[#9EE267] transition-colors text-left">
+                WhatsApp Reservasi: <span id="footer-phone-label">0813-3703-3390</span>
+              </button>
+            </p>
+            <p class="flex items-center gap-2.5 text-[#9EE267] font-medium">
+              <i data-lucide="clock" class="w-4 h-4 shrink-0"></i>
+              <span id="footer-hours">Buka Setiap Hari: 09.00 – 16.00 WITA</span>
+            </p>
+          </div>
+        </div>
+
+        <!-- Column 2: Menu Watersport -->
+        <div class="lg:col-span-3">
+          <h4 class="font-bold text-sm text-white mb-4">Watersport</h4>
+          <ul class="space-y-2.5 text-xs sm:text-sm text-[#C4D4D4]">
+            <li><a href="#paket-watersport" class="hover:text-[#9EE267] transition-colors">Paket Watersport Hemat</a></li>
+            <li><a href="#watersport-satuan" class="hover:text-[#9EE267] transition-colors">Watersport Satuan</a></li>
+            <li><a href="#tentang-kami" class="hover:text-[#9EE267] transition-colors">Tentang Kami</a></li>
+            <li><a href="#faq" class="hover:text-[#9EE267] transition-colors">Syarat &amp; Ketentuan (FAQ)</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Wahana Populer -->
+        <div class="lg:col-span-4">
+          <h4 class="font-bold text-sm text-white mb-4">Wahana Favorit Tanjung Benoa</h4>
+          <div class="flex flex-wrap gap-2">
+            <button onclick="openItemModalById('single-parasailing')" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-[#9EE267] hover:text-[#082425] text-xs transition-colors">Parasailing Adventure</button>
+            <button onclick="openItemModalById('single-banana')" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-[#9EE267] hover:text-[#082425] text-xs transition-colors">Banana Boat</button>
+            <button onclick="openItemModalById('single-jetski')" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-[#9EE267] hover:text-[#082425] text-xs transition-colors">Jet Ski</button>
+            <button onclick="openItemModalById('single-flyingfish')" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-[#9EE267] hover:text-[#082425] text-xs transition-colors">Flying Fish</button>
+            <button onclick="openItemModalById('single-seawalker')" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-[#9EE267] hover:text-[#082425] text-xs transition-colors">Ocean Sea Walker</button>
+            <button onclick="openItemModalById('single-flyboard')" class="px-3 py-1.5 rounded-full bg-white/10 hover:bg-[#9EE267] hover:text-[#082425] text-xs transition-colors">Flyboard Bali</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Copyright Bar + Discreet Admin Access Link -->
+      <div class="pt-6 flex flex-col sm:flex-row items-center justify-between gap-3 text-xs text-[#C4D4D4]/75">
+        <p>Copyright @ 2026 Yoz Bali Watersport. All Right Reserved</p>
+        <div class="flex items-center gap-4">
+          <p class="text-[#9EE267]">Harga spesial berlaku khusus pemesanan online via website.</p>
+          <button onclick="openAdminAccess()" class="inline-flex items-center gap-1 text-white/40 hover:text-[#9EE267] transition-colors" title="Login Pengelola Website">
+            <i data-lucide="lock" class="w-3 h-3"></i>
+            <span>Admin</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- FLOATING WHATSAPP ACTION BUTTON -->
+  <button
+    onclick="openDirectWhatsApp('Halo YOZ BALI WATERSPORT! Saya ingin bertanya & booking paket watersport Tanjung Benoa.')"
+    aria-label="Chat WhatsApp YOZ BALI WATERSPORT"
+    class="fixed bottom-5 right-5 z-40 inline-flex items-center gap-2.5 bg-[#9EE267] hover:bg-[#89D150] text-[#082425] font-bold text-xs sm:text-sm px-5 py-3.5 rounded-full shadow-2xl border-2 border-[#082425] transition-transform hover:scale-105"
+  >
+    <i data-lucide="message-circle" class="w-5 h-5"></i>
+    <span class="hidden sm:inline">Pesan Watersport Sekarang!</span>
+    <span class="sm:hidden">Booking WA</span>
+  </button>
+
+  <!-- ===================================================================== -->
+  <!-- INTERACTIVE MODALS (BOOKING CALCULATOR, SEARCH, WISHLIST, ADMIN)      -->
+  <!-- ===================================================================== -->
+
+  <!-- MODAL 1: BOOKING & PRICE CALCULATOR MODAL -->
+  <div id="booking-modal" class="hidden fixed inset-0 z-50 bg-[#082425]/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div id="booking-modal-content" class="bg-white rounded-2xl max-w-xl w-full overflow-hidden shadow-2xl modal-enter my-8"></div>
+  </div>
+
+  <!-- MODAL 2: INSTANT SEARCH MODAL -->
+  <div id="search-modal" class="hidden fixed inset-0 z-50 bg-[#082425]/85 backdrop-blur-md flex items-start justify-center p-4 pt-20">
+    <div class="bg-white rounded-2xl max-w-xl w-full overflow-hidden shadow-2xl modal-enter">
+      <div class="p-4 border-b border-slate-200 flex items-center gap-3">
+        <i data-lucide="search" class="w-5 h-5 text-[#5A9338]"></i>
+        <input
+          type="text"
+          id="global-search-input"
+          oninput="runGlobalSearch(this.value)"
+          placeholder="Cari Paket 1–15, Parasailing, Banana Boat, Sea Walker, Flyboard..."
+          class="flex-1 text-sm text-[#082425] focus:outline-none"
+        />
+        <button onclick="closeModal('search-modal')" class="w-8 h-8 rounded-full bg-slate-100 hover:bg-slate-200 flex items-center justify-center text-[#082425]">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="global-search-results" class="p-4 max-h-80 overflow-y-auto space-y-2"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: SESSION WISHLIST / PILIHAN WAHANA MODAL -->
+  <div id="wishlist-modal" class="hidden fixed inset-0 z-50 bg-[#082425]/80 backdrop-blur-sm flex items-center justify-center p-4 overflow-y-auto">
+    <div class="bg-white rounded-2xl max-w-lg w-full overflow-hidden shadow-2xl modal-enter my-8">
+      <div class="bg-[#082425] text-white p-5 flex items-center justify-between">
+        <div class="flex items-center gap-2.5">
+          <i data-lucide="heart" class="w-5 h-5 text-[#9EE267]"></i>
+          <h3 class="font-serif font-bold text-xl">Pilihan Paket &amp; Wahana Anda</h3>
+        </div>
+        <button onclick="closeModal('wishlist-modal')" class="w-8 h-8 rounded-full bg-white/10 flex items-center justify-center text-white">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+      <div id="wishlist-modal-content" class="p-6 max-h-[65vh] overflow-y-auto"></div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: ADMIN LOGIN GATE -->
+  <div id="admin-login-modal" class="hidden fixed inset-0 z-50 bg-[#082425]/90 backdrop-blur-md flex items-center justify-center p-4">
+    <div class="bg-white rounded-2xl max-w-md w-full overflow-hidden shadow-2xl modal-enter">
+      <div class="bg-[#082425] text-white p-6 flex items-center justify-between">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-xl bg-[#9EE267]/20 border border-[#9EE267]/50 flex items-center justify-center text-[#9EE267]">
+            <i data-lucide="shield-check" class="w-5 h-5"></i>
+          </div>
+          <div>
+            <h3 class="font-serif font-bold text-xl leading-none">Login Admin CMS</h3>
+            <p class="text-[11px] text-[#9EE267] mt-1">YOZ BALI WATERSPORT</p>
+          </div>
+        </div>
+        <button onclick="closeModal('admin-login-modal')" class="w-8 h-8 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white">
+          <i data-lucide="x" class="w-4 h-4"></i>
+        </button>
+      </div>
+
+      <form onsubmit="handleAdminLogin(event)" class="p-6 space-y-4">
+        <p class="text-xs text-[#4A5D5E] leading-relaxed">
+          Masuk ke laman khusus Admin untuk mengubah gambar, harga, paket watersport, wahana satuan, dan teks keterangan website.
+        </p>
+
+        <div>
+          <label for="admin-password-input" class="block text-xs font-bold text-[#082425] mb-1.5">Kata Sandi Admin</label>
+          <input
+            type="password"
+            id="admin-password-input"
+            required
+            placeholder="Masukkan kata sandi admin..."
+            class="w-full px-4 py-3 rounded-xl bg-[#F7FAF9] border border-slate-300 text-sm text-[#082425] focus:outline-none focus:border-[#5A9338]"
+          />
+          <p id="admin-login-error" class="hidden text-xs text-red-600 font-semibold mt-1.5">Kata sandi admin salah. Silakan coba lagi.</p>
+        </div>
+
+        <div class="bg-[#F7FAF9] border border-slate-200 rounded-xl p-3 text-[11px] text-[#4A5D5E]">
+          <strong>Sandi Default:</strong> <code class="px-1.5 py-0.5 rounded bg-white border border-slate-200 font-mono text-[#082425] font-bold">yozadmin2026</code> (Dapat diubah di dalam panel Admin).
+        </div>
+
+        <button type="submit" class="w-full py-3.5 rounded-full bg-[#9EE267] hover:bg-[#89D150] text-[#082425] font-bold text-sm flex items-center justify-center gap-2 shadow-glow-lime transition-all">
+          <i data-lucide="log-in" class="w-4 h-4"></i>
+          <span>Masuk ke Laman Admin</span>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- DEDICATED ADMIN PORTAL (FULL-SCREEN CMS PAGE FOR OWNER)               -->
+  <!-- ===================================================================== -->
+  <div id="admin-portal" class="hidden fixed inset-0 z-50 bg-[#F7FAF9] flex flex-col overflow-hidden">
+    <!-- Admin Top Header Bar -->
+    <header class="bg-[#082425] text-white border-b border-white/15 px-4 sm:px-6 py-3.5 flex flex-wrap items-center justify-between gap-3 shrink-0">
+      <div class="flex items-center gap-3">
+        <div class="w-9 h-9 rounded-xl bg-[#9EE267] text-[#082425] flex items-center justify-center font-bold">
+          <i data-lucide="layout-dashboard" class="w-5 h-5"></i>
+        </div>
+        <div>
+          <div class="flex items-center gap-2">
+            <h2 class="font-serif font-bold text-base sm:text-lg leading-none">Laman Admin — YOZ BALI WATERSPORT</h2>
+            <span class="hidden sm:inline-block px-2.5 py-0.5 rounded-full bg-[#9EE267]/20 text-[#9EE267] text-[10px] font-bold uppercase">CMS Editor</span>
+          </div>
+          <p class="text-[11px] text-[#C4D4D4] mt-0.5">Ubah gambar, paket, harga, dan seluruh teks keterangan website</p>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-2 sm:gap-2.5">
+        <button onclick="saveAdminDraft(true)" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white/10 hover:bg-white/20 border border-white/20 text-white font-semibold text-xs transition-all">
+          <i data-lucide="save" class="w-3.5 h-3.5 text-[#9EE267]"></i>
+          <span>Terapkan Perubahan</span>
+        </button>
+        <button onclick="exportStaticHtmlFile()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#9EE267] hover:bg-[#89D150] text-[#082425] font-bold text-xs shadow-glow-lime transition-all">
+          <i data-lucide="download" class="w-3.5 h-3.5"></i>
+          <span>Download HTML Permanen</span>
+        </button>
+        <button onclick="exitAdminPortal()" class="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-white text-[#082425] hover:bg-slate-200 font-bold text-xs transition-all">
+          <i data-lucide="eye" class="w-3.5 h-3.5"></i>
+          <span>Lihat Website</span>
+        </button>
+        <button onclick="logoutAdmin()" title="Keluar / Kunci Admin" class="w-9 h-9 rounded-full bg-red-500/20 hover:bg-red-500 text-red-200 hover:text-white flex items-center justify-center transition-colors">
+          <i data-lucide="log-out" class="w-4 h-4"></i>
+        </button>
+      </div>
+    </header>
+
+    <!-- Admin Body: Sidebar Navigation + Main Editor Workspace -->
+    <div class="flex-1 flex flex-col lg:flex-row overflow-hidden">
+      <!-- Admin Navigation Tabs -->
+      <aside class="bg-white border-b lg:border-b-0 lg:border-r border-slate-200 lg:w-64 shrink-0 overflow-x-auto lg:overflow-y-auto">
+        <nav class="flex lg:flex-col p-3 gap-1.5 min-w-max lg:min-w-0">
+          <button onclick="switchAdminTab('hero')" data-admin-tab="hero" class="admin-tab-btn active flex items-center gap-2.5 px-4 py-3 rounded-xl text-xs sm:text-sm font-bold bg-[#082425] text-white text-left transition-all">
+            <i data-lucide="image" class="w-4 h-4 text-[#9EE267]"></i>
+            <span>1. Hero &amp; Kontak Utama</span>
+          </button>
+          <button onclick="switchAdminTab('packages')" data-admin-tab="packages" class="admin-tab-btn flex items-center gap-2.5 px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-[#4A5D5E] hover:bg-slate-100 text-left transition-all">
+            <i data-lucide="package" class="w-4 h-4"></i>
+            <span>2. Paket Watersport (15)</span>
+          </button>
+          <button onclick="switchAdminTab('singles')" data-admin-tab="singles" class="admin-tab-btn flex items-center gap-2.5 px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-[#4A5D5E] hover:bg-slate-100 text-left transition-all">
+            <i data-lucide="waves" class="w-4 h-4"></i>
+            <span>3. Watersport Satuan (11)</span>
+          </button>
+          <button onclick="switchAdminTab('about')" data-admin-tab="about" class="admin-tab-btn flex items-center gap-2.5 px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-[#4A5D5E] hover:bg-slate-100 text-left transition-all">
+            <i data-lucide="info" class="w-4 h-4"></i>
+            <span>4. Tentang &amp; Keunggulan</span>
+          </button>
+          <button onclick="switchAdminTab('faq')" data-admin-tab="faq" class="admin-tab-btn flex items-center gap-2.5 px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-[#4A5D5E] hover:bg-slate-100 text-left transition-all">
+            <i data-lucide="help-circle" class="w-4 h-4"></i>
+            <span>5. FAQ &amp; Footer</span>
+          </button>
+          <button onclick="switchAdminTab('settings')" data-admin-tab="settings" class="admin-tab-btn flex items-center gap-2.5 px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-[#4A5D5E] hover:bg-slate-100 text-left transition-all">
+            <i data-lucide="settings" class="w-4 h-4"></i>
+            <span>6. Keamanan &amp; Reset</span>
+          </button>
+        </nav>
+      </aside>
+
+      <!-- Admin Workspace Content -->
+      <main id="admin-workspace" class="flex-1 overflow-y-auto p-4 sm:p-8">
+        <!-- Rendered dynamically by JS based on active Admin Tab -->
+      </main>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION BANNER -->
+  <div id="toast-notification" class="hidden fixed top-20 right-4 z-50 bg-[#082425] text-white border border-[#9EE267] px-5 py-3.5 rounded-2xl shadow-2xl flex items-center gap-3 text-xs sm:text-sm font-medium max-w-sm">
+    <i data-lucide="check-circle-2" class="w-5 h-5 text-[#9EE267] shrink-0"></i>
+    <span id="toast-message">Berhasil!</span>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT: DATA 15 PAKET WATERSPORT & 11 WATERSPORT SATUAN           -->
+  <!-- ===================================================================== -->
+  <script>
+    /**
+     * KONFIGURASI UTAMA YOZ BALI WATERSPORT
+     */
+    const SITE_CONFIG = {
+      brandName: "YOZ BALI WATERSPORT",
+      whatsappNumber: "6281337033390",
+      whatsappDisplay: "0813-3703-3390",
+      address: "Jl. Pratama, Tanjung Benoa, Kec. Kuta Sel., Kabupaten Badung, Bali",
+      operatingHours: "Buka Setiap Hari: 09.00 – 16.00 WITA",
+      adminPassword: "yozadmin2026"
+    };
+
+    /**
+     * KONTEN TEKS & GAMBAR HALAMAN UTAMA (DAPAT DIMODIFIKASI DI LAMAN ADMIN)
+     */
+    const SITE_CONTENT = {
+      heroEyebrow: "PUSAT WISATA BAHARI NO. 1 DI BALI SELATAN",
+      heroTitle1: "YOZ BALI",
+      heroTitleScript: "Watersport",
+      heroTitle2: "Tanjung Benoa",
+      heroSubtitle: "Nikmati pengalaman liburan yang seru dan tak terlupakan bersama kami di Tanjung Benoa, Bali! Kami menghadirkan berbagai aktivitas Watersport yang menyenangkan dan penuh adrenalin.",
+      heroImage: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=1920&q=85",
+      heroStat1Val: "15+",
+      heroStat1Label: "Paket Hemat",
+      heroStat2Val: "11+",
+      heroStat2Label: "Wahana Seru",
+      heroStat3Val: "100%",
+      heroStat3Label: "Asuransi Peserta",
+      heroShuttle: "Gratis Antar Jemput: Area Tanjung Benoa, Nusa Dua, Kuta, Jimbaran, Sanur (Min. 2 org)",
+      heroWatermark1: "Promo Diskon Online",
+      heroWatermark2: "Hingga 50%",
+
+      pkgEyebrow: "PROMO DISKON ONLINE HINGGA 50%",
+      pkgTitle: "Paket Yoz Bali Watersport",
+      pkgDesc: "Paket hemat Watersport Tanjung Benoa terdiri dari kombinasi 3 hingga 4 jenis wahana permainan favorit. Harga sudah termasuk peralatan lengkap, instruktur, loker, asuransi, dan gratis antar-jemput (min. 2 orang).",
+
+      singleEyebrow: "PILIH PERMAINAN FAVORIT ANDA",
+      singleTitle: "Wahana Aktivitas",
+      singleScript: "Watersport Satuan",
+      singleDesc: "Selain paket kombinasi, kami juga menyediakan 11 jenis kegiatan watersport satuan yang dapat Anda pilih sesuai selera. Harga satuan sudah termasuk peralatan & asuransi.",
+
+      aboutEyebrow: "TENTANG YOZ BALI WATERSPORT",
+      aboutTitle: "Surga Tropis Aktivitas Wisata Bahari di Bali Selatan",
+      aboutP1: "Yoz Bali Watersport hadir memberikan layanan wisata air terbaik di Pantai Tanjung Benoa, Bali Selatan. Kami menawarkan 11 Jenis Wahana Watersport serta 15 Paket Kombinasi Hemat yang dirancang khusus untuk liburan seru bersama keluarga, pasangan, maupun rombongan kantor.",
+      aboutP2: "Peralatan keselamatan standar internasional dan instruktur profesional berpengalaman siap mendampingi setiap aktivitas Anda di atas maupun di bawah air.",
+      aboutImg1: "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=800&q=80",
+      aboutImg2: "https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?auto=format&fit=crop&w=600&q=80",
+      aboutBadgeTitle: "15 Paket & 11 Wahana",
+      aboutBadgeDesc: "Operator resmi aktivitas wisata bahari di Pantai Tanjung Benoa, Bali Selatan.",
+
+      whyChooseUs: [
+        {
+          icon: "smile",
+          title: "Pelayanan Staff Ramah",
+          desc: "Tim pemandu & kru pantai yang sigap, komunikatif, dan bersahabat mendampingi selama di lokasi."
+        },
+        {
+          icon: "tag",
+          title: "Harga Watersport Terhemat",
+          desc: "Harga promo pemesanan online jauh lebih hemat dibanding harga publish di lokasi (diskon hingga 50%)."
+        },
+        {
+          icon: "waves",
+          title: "Wahana Watersport Terbaik",
+          desc: "Peralatan modern terawat mulai dari Jet Ski, Parasailing Adventure, Flyboard, hingga Ocean Sea Walker."
+        },
+        {
+          icon: "shield-check",
+          title: "Asuransi Bagi Semua Peserta",
+          desc: "Setiap transaksi sudah termasuk perlindungan asuransi resmi, instruktur berlisensi & fasilitas loker."
+        }
+      ],
+
+      footerCtaScript: "Liburan Seru di Tanjung Benoa",
+      footerCtaTitle: "Rasakan Sensasi Bermain Watersport yang Berbeda di Bali Bersama Kami!",
+      footerCtaDesc: "Booking secara online untuk kegiatan watersport yang Anda sukai bersama keluarga & sahabat sekarang juga.",
+      footerDesc: "Operator resmi aktivitas wisata bahari dan paket watersport murah di Tanjung Benoa, Nusa Dua, Bali. Mengutamakan keselamatan, kenyamanan, dan kepuasan liburan Anda."
+    };
+
+    /**
+     * DATA 15 PAKET HEMAT WATERSPORT TANJUNG BENOA
+     */
+    const PAKET_WATERSPORT_DATA = [
+      {
+        id: "pkg-1",
+        title: "Paket Watersport 1",
+        badge: "Terlaris",
+        price: 275000,
+        priceLabel: "Rp275rb",
+        unit: "/orang",
+        categories: ["Populer", "Hemat"],
+        image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Parasailing Adventure",
+          "Banana Boat",
+          "Jet Ski (With Instructor)"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      },
+      {
+        id: "pkg-2",
+        title: "Paket Watersport 2",
+        badge: "Favorit Keluarga",
+        price: 325000,
+        priceLabel: "Rp325rb",
+        unit: "/orang",
+        categories: ["Keluarga", "Hemat"],
+        image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Parasailing Adventure",
+          "Banana Boat",
+          "Flying Fish"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      },
+      {
+        id: "pkg-3",
+        title: "Paket Watersport 3",
+        badge: "",
+        price: 375000,
+        priceLabel: "Rp375rb",
+        unit: "/orang",
+        categories: ["Keluarga"],
+        image: "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Snorkeling",
+          "Banana Boat",
+          "Flying Fish"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      },
+      {
+        id: "pkg-4",
+        title: "Paket Watersport 4",
+        badge: "",
+        price: 450000,
+        priceLabel: "Rp450rb",
+        unit: "/orang",
+        categories: ["Adrenalin"],
+        image: "https://images.unsplash.com/photo-1682687220742-aba13b6e50ba?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Parasailing Adventure",
+          "Scuba Diving",
+          "Banana Boat"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      },
+      {
+        id: "pkg-5",
+        title: "Paket Watersport 5",
+        badge: "Adrenalin",
+        price: 550000,
+        priceLabel: "Rp550rb",
+        unit: "/orang",
+        categories: ["Adrenalin"],
+        image: "https://images.unsplash.com/photo-1544551763-77ef2d0cfc6c?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Parasailing Adventure",
+          "Scuba Diving",
+          "Flying Fish"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      },
+      {
+        id: "pkg-6",
+        title: "Paket Watersport 6",
+        badge: "",
+        price: 500000,
+        priceLabel: "Rp500rb",
+        unit: "/orang",
+        categories: ["Adrenalin"],
+        image: "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Scuba Diving",
+          "Parasailing Adventure",
+          "Rolling Donut"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      },
+      {
+        id: "pkg-7",
+        title: "Paket Watersport 7",
+        badge: "Populer",
+        price: 525000,
+        priceLabel: "Rp525rb",
+        unit: "/orang",
+        categories: ["Populer", "Keluarga"],
+        image: "https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Ocean Sea Walker",
+          "Banana Boat",
+          "Parasailing Adventure"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      },
+      {
+        id: "pkg-8",
+        title: "Paket Watersport 8",
+        badge: "Ramah Anak",
+        price: 300000,
+        priceLabel: "Rp300rb",
+        unit: "/orang",
+        categories: ["Keluarga", "Hemat"],
+        image: "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Glass Bottom Boat",
+          "Wisata Pulau Penyu",
+          "Snorkeling"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      },
+      {
+        id: "pkg-9",
+        title: "Paket Watersport 9",
+        badge: "Paling Hemat",
+        price: 225000,
+        priceLabel: "Rp225rb",
+        unit: "/orang",
+        categories: ["Populer", "Hemat", "Keluarga"],
+        image: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Parasailing Adventure",
+          "Banana Boat",
+          "Rolling Donut"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      },
+      {
+        id: "pkg-10",
+        title: "Paket Watersport 10",
+        badge: "",
+        price: 275000,
+        priceLabel: "Rp275rb",
+        unit: "/orang",
+        categories: ["Keluarga", "Hemat"],
+        image: "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Parasailing Adventure",
+          "Banana Boat",
+          "Snorkeling"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      },
+      {
+        id: "pkg-11",
+        title: "Paket Watersport 11",
+        badge: "",
+        price: 500000,
+        priceLabel: "Rp500rb",
+        unit: "/orang",
+        categories: ["Adrenalin"],
+        image: "https://images.unsplash.com/photo-1530053969600-caed2596d242?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Parasailing Adventure",
+          "Jet Ski (With Instructor)",
+          "Scuba Diving"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      },
+      {
+        id: "pkg-12",
+        title: "Paket Watersport 12",
+        badge: "",
+        price: 525000,
+        priceLabel: "Rp525rb",
+        unit: "/orang",
+        categories: ["Adrenalin"],
+        image: "https://images.unsplash.com/photo-1516483638261-f4dbaf036963?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Parasailing Adventure",
+          "Snorkeling",
+          "Jet Ski (With Instructor)"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      },
+      {
+        id: "pkg-13",
+        title: "Paket Watersport 13",
+        badge: "Best Value",
+        price: 350000,
+        priceLabel: "Rp350rb",
+        unit: "/orang",
+        categories: ["Populer", "Hemat", "Adrenalin"],
+        image: "https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Parasailing Adventure",
+          "Jet Ski (With Instructor)",
+          "Flying Fish"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      },
+      {
+        id: "pkg-14",
+        title: "Paket Watersport 14",
+        badge: "",
+        price: 350000,
+        priceLabel: "Rp350rb",
+        unit: "/orang",
+        categories: ["Hemat"],
+        image: "https://images.unsplash.com/photo-1500375592092-40eb2168fd21?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Parasailing Adventure",
+          "Snorkeling",
+          "Jet Ski (With Instructor)"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      },
+      {
+        id: "pkg-15",
+        title: "Paket Watersport 15",
+        badge: "4 Wahana Lengkap",
+        price: 425000,
+        priceLabel: "Rp425rb",
+        unit: "/orang",
+        categories: ["Populer", "Adrenalin"],
+        image: "https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=800&q=80",
+        activities: [
+          "Parasailing Adventure",
+          "Banana Boat",
+          "Snorkeling",
+          "Jet Ski (With Instructor)"
+        ],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      }
+    ];
+
+    /**
+     * DATA 11 WAHANA AKTIVITAS WATERSPORT SATUAN
+     */
+    const WATERSPORT_SATUAN_DATA = [
+      {
+        id: "single-banana",
+        title: "Banana Boat",
+        duration: "15 Menit",
+        price: 80000,
+        priceLabel: "Rp80rb",
+        unit: "/orang",
+        isPerBoat: false,
+        category: "Seru Berkelompok",
+        description: "Perahu karet berbentuk pisang ditarik speedboat seru bersama teman atau keluarga.",
+        image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: "single-parasailing",
+        title: "Parasailing Adventure",
+        duration: "1 Putaran (±6 Menit)",
+        price: 150000,
+        priceLabel: "Rp150rb",
+        unit: "/orang",
+        isPerBoat: false,
+        category: "Udara & Kecepatan",
+        description: "Terbang tinggi di atas pantai Tanjung Benoa menikmati panorama laut biru dari udara.",
+        image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: "single-jetski",
+        title: "Jet Ski (With Instructor)",
+        duration: "15 Menit",
+        price: 160000,
+        priceLabel: "Rp160rb",
+        unit: "/orang",
+        isPerBoat: false,
+        category: "Udara & Kecepatan",
+        description: "Pacu adrenalin membelah ombak dengan motor air bertenaga didampingi instruktur.",
+        image: "https://images.unsplash.com/photo-1530053969600-caed2596d242?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: "single-donut",
+        title: "Rolling Donut",
+        duration: "15 Menit",
+        price: 100000,
+        priceLabel: "Rp100rb",
+        unit: "/orang",
+        isPerBoat: false,
+        category: "Seru Berkelompok",
+        description: "Duduk di atas ban donat raksasa yang berputar-putar seru di atas permukaan air.",
+        image: "https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: "single-flyingfish",
+        title: "Flying Fish",
+        duration: "2x Terbang (±10 Menit)",
+        price: 165000,
+        priceLabel: "Rp165rb",
+        unit: "/orang",
+        isPerBoat: false,
+        category: "Udara & Kecepatan",
+        description: "Sensasi melayang terbang melawan angin di atas perahu karet khusus.",
+        image: "https://images.unsplash.com/photo-1506929562872-bb421503ef21?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: "single-snorkeling",
+        title: "Snorkeling",
+        duration: "1 Jam",
+        price: 140000,
+        priceLabel: "Rp140rb",
+        unit: "/orang",
+        isPerBoat: false,
+        category: "Bawah Laut",
+        description: "Menjelajahi keindahan ikan hias tropis dan terumbu karang dangkal yang jernih.",
+        image: "https://images.unsplash.com/photo-1583212292454-1fe6229603b7?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: "single-scuba",
+        title: "Scuba Diving",
+        duration: "1x Dive (±30 Menit)",
+        price: 325000,
+        priceLabel: "Rp325rb",
+        unit: "/orang",
+        isPerBoat: false,
+        category: "Bawah Laut",
+        description: "Menyelam lebih dalam menyapa biota laut Bali bersama instruktur selam bersertifikat.",
+        image: "https://images.unsplash.com/photo-1682687220742-aba13b6e50ba?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: "single-seawalker",
+        title: "Ocean Sea Walker",
+        duration: "30 Menit",
+        price: 350000,
+        priceLabel: "Rp350rb",
+        unit: "/orang",
+        isPerBoat: false,
+        category: "Bawah Laut",
+        description: "Berjalan santai di dasar laut menggunakan helm oksigen kedap air tanpa perlu bisa berenang.",
+        image: "https://images.unsplash.com/photo-1539367628448-4bc5c9d171c8?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: "single-turtle",
+        title: "Glass Bottom Boat + Pulau Penyu",
+        duration: "1 - 1.5 Jam",
+        price: 350000,
+        priceLabel: "Rp350rb /Boat",
+        unit: "/Boat (Max 10 org)",
+        isPerBoat: true,
+        category: "Seru Berkelompok",
+        description: "Melihat pemandangan bawah laut dari kaca perahu menuju konservasi Penyu Hijau.",
+        image: "https://images.unsplash.com/photo-1519046904884-53103b34b206?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: "single-wakeboarding",
+        title: "Wakeboarding",
+        duration: "15 Menit",
+        price: 250000,
+        priceLabel: "Rp250rb",
+        unit: "/orang",
+        isPerBoat: false,
+        category: "Udara & Kecepatan",
+        description: "Meluncur di atas papan seluncur air sambil ditarik kecepatan speedboat.",
+        image: "https://images.unsplash.com/photo-1505118380757-91f5f5632de0?auto=format&fit=crop&w=800&q=80"
+      },
+      {
+        id: "single-flyboard",
+        title: "Flyboard Bali",
+        duration: "20 Menit",
+        price: 550000,
+        priceLabel: "Rp550rb",
+        unit: "/orang",
+        isPerBoat: false,
+        category: "Udara & Kecepatan",
+        description: "Terbang melayang di atas permukaan laut dengan dorongan tekanan air jet futuristik.",
+        image: "https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=800&q=80"
+      }
+    ];
+
+    /**
+     * DATA FAQ RESMI YOZ BALI WATERSPORT
+     */
+    const FAQ_DATA = [
+      {
+        q: "Apakah harga paket sudah termasuk antar jemput hotel?",
+        a: "Ya! Pemesanan Paket Watersport Hemat sudah termasuk layanan gratis antar jemput pulang-pergi (PP) khusus untuk area Tanjung Benoa, Nusa Dua, Kuta, Jimbaran, dan Sanur dengan minimal pemesanan 2 orang."
+      },
+      {
+        q: "Jam berapa waktu terbaik untuk bermain watersport di Tanjung Benoa?",
+        a: "Waktu terbaik untuk bermain watersport adalah pagi hingga siang hari antara pukul 09.00 – 13.00 WITA karena kondisi air laut sedang pasang dan ombak relatif tenang sehingga semua wahana (termasuk Snorkeling, Sea Walker, dan Pulau Penyu) dapat beroperasi optimal."
+      },
+      {
+        q: "Bagaimana cara pembayaran dan apakah bisa bayar di lokasi?",
+        a: "Sangat fleksibel! Anda dapat melakukan reservasi jadwal terlebih dahulu melalui WhatsApp kami untuk mengunci harga promo online (diskon hingga 50%), kemudian pembayaran dapat dilakukan melalui transfer bank atau bayar langsung di lokasi sebelum aktivitas dimulai."
+      },
+      {
+        q: "Perlengkapan apa saja yang perlu dibawa peserta?",
+        a: "Peserta disarankan membawa pakaian ganti, pakaian renang, tabir surya (sunblock), kacamata hitam, serta uang tunai secukupnya untuk keperluan pribadi. Handuk, loker penyimpanan barang, pelampung (life jacket), dan seluruh peralatan permainan sudah kami sediakan lengkap di lokasi."
+      }
+    ];
+
+    // =========================================================================
+    // STATE APLIKASI
+    // =========================================================================
+    let activePackageFilter = "All";
+    let packageSearchQuery = "";
+    let activeSingleFilter = "All";
+    let sessionWishlist = [];
+    let currentBookingItem = null;
+    let participantQty = 2;
+    let isAdminAuthenticated = false;
+    let activeAdminTab = "hero";
+    let selectedAdminPkgId = "pkg-1";
+    let selectedAdminSingleId = "single-banana";
+    const ADMIN_STORAGE_KEY = "yoz_bali_watersport_cms_v1";
+
+    function formatRupiah(amount) {
+      return "Rp " + Number(amount).toLocaleString("id-ID");
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById("toast-notification");
+      const msgEl = document.getElementById("toast-message");
+      if (!toast || !msgEl) return;
+      msgEl.textContent = message;
+      toast.classList.remove("hidden");
+      clearTimeout(window._toastTimer);
+      window._toastTimer = setTimeout(() => {
+        toast.classList.add("hidden");
+      }, 3200);
+    }
+
+    function closeModal(modalId) {
+      const el = document.getElementById(modalId);
+      if (el) el.classList.add("hidden");
+    }
+
+    function toggleMobileMenu() {
+      const drawer = document.getElementById("mobile-drawer");
+      if (drawer) drawer.classList.toggle("hidden");
+    }
+
+    function openDirectWhatsApp(message) {
+      const phone = SITE_CONFIG.whatsappNumber.replace(/[^0-9]/g, "");
+      const url = `https://wa.me/${phone}?text=${encodeURIComponent(message)}`;
+      window.open(url, "_blank", "noopener,noreferrer");
+    }
+
+    // =========================================================================
+    // SINKRONISASI KONTEN STATIS KE DOM HALAMAN PUBLIK
+    // =========================================================================
+    function applySiteContentToDom() {
+      const setText = (id, val) => {
+        const el = document.getElementById(id);
+        if (el && val !== undefined) el.textContent = val;
+      };
+
+      setText("hero-eyebrow", SITE_CONTENT.heroEyebrow);
+      setText("hero-title-1", SITE_CONTENT.heroTitle1);
+      setText("hero-title-script", SITE_CONTENT.heroTitleScript);
+      setText("hero-title-2", SITE_CONTENT.heroTitle2);
+      setText("hero-subtitle", SITE_CONTENT.heroSubtitle);
+      setText("hero-stat-1-val", SITE_CONTENT.heroStat1Val);
+      setText("hero-stat-1-label", SITE_CONTENT.heroStat1Label);
+      setText("hero-stat-2-val", SITE_CONTENT.heroStat2Val);
+      setText("hero-stat-2-label", SITE_CONTENT.heroStat2Label);
+      setText("hero-stat-3-val", SITE_CONTENT.heroStat3Val);
+      setText("hero-stat-3-label", SITE_CONTENT.heroStat3Label);
+      setText("hero-watermark-1", SITE_CONTENT.heroWatermark1);
+      setText("hero-watermark-2", SITE_CONTENT.heroWatermark2);
+
+      const shuttleEl = document.getElementById("hero-shuttle-text");
+      if (shuttleEl) {
+        shuttleEl.textContent = SITE_CONTENT.heroShuttle;
+      }
+
+      const heroImg = document.getElementById("hero-bg-img");
+      if (heroImg && SITE_CONTENT.heroImage) heroImg.src = SITE_CONTENT.heroImage;
+
+      setText("pkg-section-eyebrow", SITE_CONTENT.pkgEyebrow);
+      setText("pkg-section-title", SITE_CONTENT.pkgTitle);
+      setText("pkg-section-desc", SITE_CONTENT.pkgDesc);
+      setText("pkg-count-label", PAKET_WATERSPORT_DATA.length);
+
+      setText("single-section-eyebrow", SITE_CONTENT.singleEyebrow);
+      setText("single-section-title", SITE_CONTENT.singleTitle);
+      setText("single-section-script", SITE_CONTENT.singleScript);
+      setText("single-section-desc", SITE_CONTENT.singleDesc);
+      setText("single-count-label", WATERSPORT_SATUAN_DATA.length);
+
+      setText("about-eyebrow", SITE_CONTENT.aboutEyebrow);
+      setText("about-title", SITE_CONTENT.aboutTitle);
+      setText("about-p1", SITE_CONTENT.aboutP1);
+      setText("about-p2", SITE_CONTENT.aboutP2);
+      setText("about-badge-title", SITE_CONTENT.aboutBadgeTitle);
+      setText("about-badge-desc", SITE_CONTENT.aboutBadgeDesc);
+
+      const aboutImg1 = document.getElementById("about-img-1");
+      if (aboutImg1 && SITE_CONTENT.aboutImg1) aboutImg1.src = SITE_CONTENT.aboutImg1;
+      const aboutImg2 = document.getElementById("about-img-2");
+      if (aboutImg2 && SITE_CONTENT.aboutImg2) aboutImg2.src = SITE_CONTENT.aboutImg2;
+
+      setText("footer-cta-script", SITE_CONTENT.footerCtaScript);
+      setText("footer-cta-title", SITE_CONTENT.footerCtaTitle);
+      setText("footer-cta-desc", SITE_CONTENT.footerCtaDesc);
+      setText("footer-desc", SITE_CONTENT.footerDesc);
+      setText("footer-address", SITE_CONFIG.address);
+      setText("footer-phone-label", SITE_CONFIG.whatsappDisplay);
+      setText("footer-hours", SITE_CONFIG.operatingHours);
+    }
+
+    // =========================================================================
+    // RENDER 15 PAKET WATERSPORT HEMAT
+    // =========================================================================
+    function renderPackages() {
+      const grid = document.getElementById("packages-grid");
+      if (!grid) return;
+
+      const filtered = PAKET_WATERSPORT_DATA.filter((pkg) => {
+        const matchCat = activePackageFilter === "All" || (pkg.categories && pkg.categories.includes(activePackageFilter));
+        const q = packageSearchQuery.trim().toLowerCase();
+        const matchSearch =
+          !q ||
+          pkg.title.toLowerCase().includes(q) ||
+          pkg.activities.some((act) => act.toLowerCase().includes(q)) ||
+          (pkg.badge && pkg.badge.toLowerCase().includes(q));
+        return matchCat && matchSearch;
+      });
+
+      if (filtered.length === 0) {
+        grid.innerHTML = `
+          <div class="col-span-full bg-white/5 border border-white/15 rounded-2xl p-10 text-center">
+            <p class="font-serif font-bold text-white text-xl">Paket tidak ditemukan</p>
+            <p class="text-xs sm:text-sm text-[#C4D4D4] mt-2">Coba kata kunci wahana lain seperti Parasailing, Jet Ski, Banana Boat, atau Scuba Diving.</p>
+            <button onclick="filterPackages('All'); document.getElementById('package-search-input').value=''; packageSearchQuery=''; renderPackages();" class="mt-4 px-5 py-2.5 rounded-full bg-[#9EE267] text-[#082425] font-bold text-xs">
+              Reset Filter Paket
+            </button>
+          </div>
+        `;
+        return;
+      }
+
+      grid.innerHTML = filtered
+        .map((pkg) => {
+          const isSaved = sessionWishlist.includes(pkg.id);
+          const badgeHtml = pkg.badge
+            ? `<span class="px-3 py-1 rounded-full bg-[#9EE267] text-[#082425] text-[11px] font-bold uppercase tracking-wider shadow">${pkg.badge}</span>`
+            : `<span class="px-3 py-1 rounded-full bg-[#082425]/80 backdrop-blur-md border border-white/20 text-white text-[11px] font-semibold">Paket Hemat</span>`;
+
+          const activitiesHtml = pkg.activities
+            .map(
+              (act) => `
+              <li class="flex items-center gap-2.5 text-xs sm:text-sm text-white/95">
+                <span class="w-5 h-5 rounded-full bg-[#9EE267]/20 text-[#9EE267] flex items-center justify-center shrink-0">
+                  <i data-lucide="check" class="w-3.5 h-3.5"></i>
+                </span>
+                <span>${act}</span>
+              </li>
+            `
+            )
+            .join("");
+
+          return `
+            <article class="group bg-[#0E3638]/90 border border-white/15 hover:border-[#9EE267]/60 rounded-2xl overflow-hidden flex flex-col justify-between transition-all duration-300 shadow-lg hover:shadow-2xl">
+              <div>
+                <!-- Banner Gambar Paket -->
+                <div class="relative h-48 overflow-hidden bg-[#051819]">
+                  <img
+                    src="${pkg.image}"
+                    onerror="this.src='https://placehold.co/800x450/082425/9EE267?text=${encodeURIComponent(pkg.title)}'"
+                    alt="${pkg.title}"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-[#0E3638] via-[#082425]/30 to-transparent"></div>
+
+                  <!-- Badge & Wishlist Top Bar -->
+                  <div class="absolute top-3.5 left-3.5 right-3.5 flex items-center justify-between gap-2">
+                    ${badgeHtml}
+                    <button
+                      onclick="toggleWishlist('${pkg.id}')"
+                      aria-label="Simpan ke Favorit"
+                      class="w-9 h-9 rounded-full backdrop-blur-md ${isSaved ? "bg-[#9EE267] text-[#082425]" : "bg-[#082425]/60 text-white hover:bg-white/25"} border border-white/20 flex items-center justify-center transition-colors"
+                    >
+                      <i data-lucide="heart" class="w-4 h-4 ${isSaved ? "fill-current" : ""}"></i>
+                    </button>
+                  </div>
+
+                  <!-- Price Overlay Bottom -->
+                  <div class="absolute bottom-3 left-4 right-4 flex items-end justify-between">
+                    <h3 class="font-serif font-bold text-white text-xl leading-tight">${pkg.title}</h3>
+                    <div class="text-right">
+                      <span class="font-serif font-bold text-[#9EE267] text-2xl leading-none">${pkg.priceLabel}</span>
+                      <span class="block text-[11px] text-[#C4D4D4]">${pkg.unit}</span>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Daftar Wahana di Dalam Paket -->
+                <div class="p-5">
+                  <p class="text-[11px] font-semibold uppercase tracking-wider text-[#9EE267] mb-3">Termasuk ${pkg.activities.length} Permainan:</p>
+                  <ul class="space-y-2 mb-4">
+                    ${activitiesHtml}
+                  </ul>
+                  <p class="text-xs text-[#C4D4D4] bg-white/5 border border-white/10 rounded-xl p-3 leading-relaxed">
+                    ${pkg.note}
+                  </p>
+                </div>
+              </div>
+
+              <!-- CTA Booking Paket -->
+              <div class="px-5 pb-5 pt-1">
+                <button
+                  onclick="openItemModalById('${pkg.id}')"
+                  class="w-full py-3 px-5 rounded-full bg-[#9EE267] hover:bg-[#89D150] text-[#082425] font-bold text-xs sm:text-sm flex items-center justify-center gap-2 transition-all shadow-glow-lime"
+                >
+                  <span>Pilih &amp; Booking Paket</span>
+                  <i data-lucide="arrow-right" class="w-4 h-4"></i>
+                </button>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function filterPackages(category) {
+      activePackageFilter = category;
+      document.querySelectorAll(".pkg-filter-btn").forEach((btn) => {
+        const isTarget = btn.getAttribute("data-pkg-filter") === category;
+        btn.className = isTarget
+          ? "pkg-filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-[#9EE267] text-[#082425] transition-all"
+          : "pkg-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white/10 text-white hover:bg-white/20 transition-all";
+      });
+      renderPackages();
+    }
+
+    function handlePackageSearch(val) {
+      packageSearchQuery = val;
+      renderPackages();
+    }
+
+    // =========================================================================
+    // RENDER 11 WATERSPORT SATUAN (DENGAN TOMBOL HITUNG HARGA & PESAN)
+    // =========================================================================
+    function renderSingles() {
+      const grid = document.getElementById("singles-grid");
+      if (!grid) return;
+
+      const filtered = WATERSPORT_SATUAN_DATA.filter((item) => {
+        return activeSingleFilter === "All" || item.category === activeSingleFilter;
+      });
+
+      grid.innerHTML = filtered
+        .map((item) => {
+          const isSaved = sessionWishlist.includes(item.id);
+          return `
+            <article class="group bg-white border border-slate-200 hover:border-[#5A9338] rounded-2xl overflow-hidden flex flex-col justify-between shadow-sm hover:shadow-soft-xl transition-all duration-300">
+              <div>
+                <!-- Gambar Wahana -->
+                <div class="relative h-44 overflow-hidden bg-slate-100">
+                  <img
+                    src="${item.image}"
+                    onerror="this.src='https://placehold.co/600x400/082425/9EE267?text=${encodeURIComponent(item.title)}'"
+                    alt="${item.title}"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                  />
+                  <div class="absolute inset-0 bg-gradient-to-t from-[#082425]/75 via-transparent to-transparent"></div>
+
+                  <span class="absolute top-3 left-3 px-3 py-1 rounded-full bg-[#082425]/85 backdrop-blur-md text-[#9EE267] text-[11px] font-semibold flex items-center gap-1.5">
+                    <i data-lucide="clock" class="w-3 h-3"></i>
+                    ${item.duration}
+                  </span>
+
+                  <button
+                    onclick="toggleWishlist('${item.id}')"
+                    aria-label="Simpan Wahana"
+                    class="absolute top-3 right-3 w-8 h-8 rounded-full backdrop-blur-md ${isSaved ? "bg-[#9EE267] text-[#082425]" : "bg-white/25 text-white hover:bg-white/40"} flex items-center justify-center transition-colors"
+                  >
+                    <i data-lucide="heart" class="w-4 h-4 ${isSaved ? "fill-current" : ""}"></i>
+                  </button>
+
+                  <span class="absolute bottom-2.5 left-3 text-[11px] font-medium text-white/90 bg-black/35 backdrop-blur-sm px-2.5 py-0.5 rounded-full">
+                    ${item.category}
+                  </span>
+                </div>
+
+                <!-- Konten Wahana -->
+                <div class="p-5">
+                  <h3 class="font-serif font-bold text-[#082425] text-lg leading-snug group-hover:text-[#5A9338] transition-colors">
+                    ${item.title}
+                  </h3>
+                  <p class="mt-2 text-xs text-[#4A5D5E] leading-relaxed line-clamp-3">
+                    ${item.description}
+                  </p>
+                </div>
+              </div>
+
+              <!-- Harga Online & Tombol Gabungan Hitung Harga & Pesan -->
+              <div class="px-5 pb-5 pt-3 border-t border-slate-100">
+                <div class="flex items-baseline justify-between mb-3.5">
+                  <span class="text-[11px] font-semibold uppercase tracking-wider text-[#5A9338]">Harga Online</span>
+                  <div class="text-right">
+                    <span class="font-serif font-bold text-[#082425] text-xl">${item.priceLabel}</span>
+                    <span class="block text-[10px] text-[#4A5D5E]">${item.unit}</span>
+                  </div>
+                </div>
+
+                <button
+                  onclick="openItemModalById('${item.id}')"
+                  class="w-full py-3 px-4 rounded-full bg-[#9EE267] hover:bg-[#89D150] text-[#082425] font-bold text-xs flex items-center justify-center gap-2 shadow-sm transition-all"
+                >
+                  <i data-lucide="calculator" class="w-4 h-4"></i>
+                  <span>Hitung Harga &amp; Pesan</span>
+                  <i data-lucide="arrow-right" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function bookSingleDirect(itemId) {
+      const item = WATERSPORT_SATUAN_DATA.find((s) => s.id === itemId);
+      if (!item) return;
+      openDirectWhatsApp(
+        `Halo YOZ BALI WATERSPORT! Saya ingin memesan wahana satuan *${item.title}* (${item.priceLabel} ${item.unit}). Mohon info jadwalnya.`
+      );
+    }
+
+    function filterSingles(category) {
+      activeSingleFilter = category;
+      document.querySelectorAll(".single-filter-btn").forEach((btn) => {
+        const isTarget = btn.getAttribute("data-single-filter") === category;
+        btn.className = isTarget
+          ? "single-filter-btn active px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold bg-[#082425] text-white transition-all"
+          : "single-filter-btn px-5 py-2.5 rounded-full text-xs sm:text-sm font-semibold bg-white border border-slate-200 text-[#082425] hover:bg-slate-100 transition-all";
+      });
+      renderSingles();
+    }
+
+    // =========================================================================
+    // RENDER KENAPA MEMILIH KAMI & FAQ
+    // =========================================================================
+    function renderWhyChooseUs() {
+      const grid = document.getElementById("why-choose-grid");
+      if (!grid) return;
+
+      grid.innerHTML = SITE_CONTENT.whyChooseUs
+        .map(
+          (item) => `
+          <div class="bg-[#F7FAF9] border border-slate-200/80 rounded-2xl p-6 hover:border-[#5A9338] transition-all">
+            <div class="w-12 h-12 rounded-2xl bg-[#082425] text-[#9EE267] flex items-center justify-center mb-4">
+              <i data-lucide="${item.icon || "check-circle"}" class="w-6 h-6"></i>
+            </div>
+            <h4 class="font-serif font-bold text-[#082425] text-lg">${item.title}</h4>
+            <p class="mt-2 text-xs sm:text-sm text-[#4A5D5E] leading-relaxed">${item.desc}</p>
+          </div>
+        `
+        )
+        .join("");
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function renderFaq() {
+      const container = document.getElementById("faq-container");
+      if (!container) return;
+
+      container.innerHTML = FAQ_DATA.map(
+        (faq, idx) => `
+        <div class="bg-white border border-slate-200 rounded-2xl overflow-hidden shadow-sm">
+          <button
+            onclick="toggleFaq(${idx})"
+            class="w-full px-6 py-4 text-left flex items-center justify-between gap-4 hover:bg-slate-50 transition-colors"
+          >
+            <span class="font-bold text-[#082425] text-sm sm:text-base">${faq.q}</span>
+            <span id="faq-icon-${idx}" class="w-8 h-8 rounded-full bg-[#F7FAF9] text-[#082425] flex items-center justify-center shrink-0 transition-transform ${idx === 0 ? "rotate-180 bg-[#9EE267]" : ""}">
+              <i data-lucide="chevron-down" class="w-4 h-4"></i>
+            </span>
+          </button>
+          <div id="faq-answer-${idx}" class="${idx === 0 ? "" : "hidden"} px-6 pb-5 pt-1 text-xs sm:text-sm text-[#4A5D5E] leading-relaxed border-t border-slate-100">
+            ${faq.a}
+          </div>
+        </div>
+      `
+      ).join("");
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function toggleFaq(idx) {
+      const ans = document.getElementById(`faq-answer-${idx}`);
+      const icon = document.getElementById(`faq-icon-${idx}`);
+      if (!ans) return;
+      const isHidden = ans.classList.contains("hidden");
+      ans.classList.toggle("hidden");
+      if (icon) {
+        if (isHidden) {
+          icon.classList.add("rotate-180", "bg-[#9EE267]");
+        } else {
+          icon.classList.remove("rotate-180", "bg-[#9EE267]");
+        }
+      }
+    }
+
+    // =========================================================================
+    // SESSION WISHLIST / DAFTAR FAVORIT PENGUNJUNG
+    // =========================================================================
+    function toggleWishlist(itemId) {
+      const idx = sessionWishlist.indexOf(itemId);
+      if (idx === -1) {
+        sessionWishlist.push(itemId);
+        showToast("Ditambahkan ke daftar pilihan favorit Anda.");
+      } else {
+        sessionWishlist.splice(idx, 1);
+        showToast("Dihapus dari daftar pilihan favorit.");
+      }
+      updateWishlistBadge();
+      renderPackages();
+      renderSingles();
+    }
+
+    function updateWishlistBadge() {
+      const badge = document.getElementById("wishlist-badge");
+      if (!badge) return;
+      if (sessionWishlist.length > 0) {
+        badge.textContent = sessionWishlist.length;
+        badge.classList.remove("hidden");
+      } else {
+        badge.classList.add("hidden");
+      }
+    }
+
+    function openWishlistModal() {
+      const modal = document.getElementById("wishlist-modal");
+      const content = document.getElementById("wishlist-modal-content");
+      if (!modal || !content) return;
+
+      const allItems = [
+        ...PAKET_WATERSPORT_DATA.map((p) => ({ ...p, kind: "Paket Hemat" })),
+        ...WATERSPORT_SATUAN_DATA.map((s) => ({ ...s, kind: "Watersport Satuan" }))
+      ];
+
+      const savedItems = allItems.filter((item) => sessionWishlist.includes(item.id));
+
+      if (savedItems.length === 0) {
+        content.innerHTML = `
+          <div class="text-center py-8">
+            <div class="w-14 h-14 rounded-full bg-[#F7FAF9] text-[#5A9338] flex items-center justify-center mx-auto mb-3">
+              <i data-lucide="heart" class="w-7 h-7"></i>
+            </div>
+            <p class="font-serif font-bold text-[#082425] text-lg">Belum ada pilihan tersimpan</p>
+            <p class="text-xs text-[#4A5D5E] mt-1">Klik ikon hati pada kartu Paket atau Wahana Satuan untuk membandingkan &amp; memesan sekaligus.</p>
+          </div>
+        `;
+      } else {
+        const listHtml = savedItems
+          .map(
+            (item) => `
+            <div class="flex items-center justify-between gap-3 p-3.5 rounded-xl bg-[#F7FAF9] border border-slate-200">
+              <div>
+                <span class="text-[10px] font-bold uppercase tracking-wider text-[#5A9338]">${item.kind}</span>
+                <h4 class="font-bold text-[#082425] text-sm">${item.title}</h4>
+                <p class="text-xs font-semibold text-[#082425]">${item.priceLabel} <span class="text-[#4A5D5E] font-normal">${item.unit}</span></p>
+              </div>
+              <div class="flex items-center gap-2">
+                <button onclick="closeModal('wishlist-modal'); openItemModalById('${item.id}');" class="px-3 py-1.5 rounded-full bg-[#9EE267] text-[#082425] font-bold text-xs">
+                  Hitung
+                </button>
+                <button onclick="toggleWishlist('${item.id}'); openWishlistModal();" class="w-8 h-8 rounded-full bg-white border border-slate-200 text-red-500 flex items-center justify-center">
+                  <i data-lucide="trash-2" class="w-3.5 h-3.5"></i>
+                </button>
+              </div>
+            </div>
+          `
+          )
+          .join("");
+
+        content.innerHTML = `
+          <div class="space-y-3 mb-5">${listHtml}</div>
+          <button onclick="bookAllWishlistWhatsApp()" class="w-full py-3.5 rounded-full bg-[#9EE267] hover:bg-[#89D150] text-[#082425] font-bold text-sm flex items-center justify-center gap-2 shadow-glow-lime">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Tanyakan Semua Pilihan via WhatsApp</span>
+          </button>
+        `;
+      }
+
+      modal.classList.remove("hidden");
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function bookAllWishlistWhatsApp() {
+      const allItems = [...PAKET_WATERSPORT_DATA, ...WATERSPORT_SATUAN_DATA];
+      const saved = allItems.filter((i) => sessionWishlist.includes(i.id));
+      const names = saved.map((i, idx) => `${idx + 1}. ${i.title} (${i.priceLabel})`).join("\n");
+      const msg = `Halo YOZ BALI WATERSPORT! Saya tertarik memesan pilihan berikut:\n\n${names}\n\nMohon informasi ketersediaan & jadwal penjemputannya.`;
+      openDirectWhatsApp(msg);
+    }
+
+    // =========================================================================
+    // KALKULATOR HARGA & BOOKING MODAL
+    // =========================================================================
+    function openItemModalById(itemId) {
+      const pkg = PAKET_WATERSPORT_DATA.find((p) => p.id === itemId);
+      const single = WATERSPORT_SATUAN_DATA.find((s) => s.id === itemId);
+      const item = pkg || single;
+      if (!item) return;
+
+      const isPackage = Boolean(pkg);
+      currentBookingItem = { ...item, isPackage };
+      participantQty = isPackage ? 2 : 1;
+
+      const modal = document.getElementById("booking-modal");
+      const content = document.getElementById("booking-modal-content");
+      if (!modal || !content) return;
+
+      const tomorrow = new Date(Date.now() + 86400000).toISOString().split("T")[0];
+      const detailList = isPackage
+        ? `<div class="bg-[#F7FAF9] rounded-xl p-3.5 border border-slate-200">
+            <p class="text-[11px] font-bold uppercase tracking-wider text-[#5A9338] mb-2">Rincian Wahana Paket:</p>
+            <ul class="space-y-1 text-xs text-[#082425]">
+              ${item.activities.map((a) => `<li class="flex items-center gap-2"><span class="w-1.5 h-1.5 rounded-full bg-[#5A9338]"></span>${a}</li>`).join("")}
+            </ul>
+            <p class="text-[11px] text-[#4A5D5E] mt-2 pt-2 border-t border-slate-200">${item.note}</p>
+          </div>`
+        : `<div class="bg-[#F7FAF9] rounded-xl p-3.5 border border-slate-200">
+            <p class="text-xs text-[#4A5D5E]">${item.description}</p>
+            <p class="text-[11px] font-semibold text-[#5A9338] mt-1.5">Durasi: ${item.duration} &bull; Sudah termasuk peralatan &amp; asuransi.</p>
+          </div>`;
+
+      const qtyLabel = item.isPerBoat ? "Jumlah Boat (Max 10 org/boat)" : "Jumlah Peserta (Orang)";
+      const initialTotal = item.price * participantQty;
+
+      content.innerHTML = `
+        <div class="relative h-44 bg-[#082425]">
+          <img src="${item.image}" onerror="this.src='https://placehold.co/800x400/082425/9EE267?text=YOZ+BALI+WATERSPORT'" alt="${item.title}" class="w-full h-full object-cover opacity-80" />
+          <div class="absolute inset-0 bg-gradient-to-t from-[#082425] via-[#082425]/45 to-transparent"></div>
+          <button onclick="closeModal('booking-modal')" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-black/40 hover:bg-black/60 text-white flex items-center justify-center">
+            <i data-lucide="x" class="w-4 h-4"></i>
+          </button>
+          <div class="absolute bottom-4 left-6 right-6 flex items-end justify-between text-white">
+            <div>
+              <span class="px-2.5 py-0.5 rounded-full bg-[#9EE267] text-[#082425] text-[10px] font-bold uppercase">${isPackage ? "Paket Hemat" : "Watersport Satuan"}</span>
+              <h3 class="font-serif font-bold text-2xl mt-1">${item.title}</h3>
+            </div>
+            <div class="text-right">
+              <p class="font-serif font-bold text-[#9EE267] text-2xl leading-none">${item.priceLabel}</p>
+              <p class="text-[11px] text-white/80">${item.unit}</p>
+            </div>
+          </div>
+        </div>
+
+        <form onsubmit="submitBookingWhatsApp(event)" class="p-6 space-y-4">
+          ${detailList}
+
+          <!-- Kalkulator Jumlah Peserta -->
+          <div class="flex items-center justify-between bg-[#082425] text-white p-4 rounded-xl">
+            <div>
+              <p class="text-xs font-bold">${qtyLabel}</p>
+              <p class="text-[11px] text-[#C4D4D4]">${isPackage ? "Min. 2 orang untuk gratis antar-jemput" : "Harga promo pemesanan online"}</p>
+            </div>
+            <div class="flex items-center gap-3">
+              <button type="button" onclick="updateParticipantQty(-1)" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white/25 font-bold flex items-center justify-center">-</button>
+              <span id="calc-qty-display" class="font-serif font-bold text-lg w-6 text-center">${participantQty}</span>
+              <button type="button" onclick="updateParticipantQty(1)" class="w-8 h-8 rounded-full bg-[#9EE267] text-[#082425] font-bold flex items-center justify-center">+</button>
+            </div>
+          </div>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+            <div>
+              <label class="block text-xs font-bold text-[#082425] mb-1">Nama Pemesan</label>
+              <input type="text" id="booking-guest-name" required placeholder="Nama lengkap Anda" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs sm:text-sm focus:outline-none focus:border-[#5A9338]" />
+            </div>
+            <div>
+              <label class="block text-xs font-bold text-[#082425] mb-1">Tanggal Bermain</label>
+              <input type="date" id="booking-date" required value="${tomorrow}" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs sm:text-sm focus:outline-none focus:border-[#5A9338]" />
+            </div>
+          </div>
+
+          <div>
+            <label class="block text-xs font-bold text-[#082425] mb-1">Hotel / Area Penjemputan (Opsional)</label>
+            <input type="text" id="booking-hotel" placeholder="Contoh: Hotel di Nusa Dua / Kuta / Datang Sendiri" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs sm:text-sm focus:outline-none focus:border-[#5A9338]" />
+          </div>
+
+          <!-- Total Estimasi Harga -->
+          <div class="flex items-center justify-between pt-2 border-t border-slate-200">
+            <span class="text-xs font-semibold text-[#4A5D5E]">Estimasi Total Pembayaran:</span>
+            <span id="calc-total-display" class="font-serif font-bold text-2xl text-[#082425]">${formatRupiah(initialTotal)}</span>
+          </div>
+
+          <button type="submit" class="w-full py-3.5 rounded-full bg-[#9EE267] hover:bg-[#89D150] text-[#082425] font-bold text-sm flex items-center justify-center gap-2 shadow-glow-lime transition-all">
+            <i data-lucide="message-circle" class="w-4 h-4"></i>
+            <span>Kirim Reservasi via WhatsApp</span>
+          </button>
+        </form>
+      `;
+
+      modal.classList.remove("hidden");
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function updateParticipantQty(delta) {
+      if (!currentBookingItem) return;
+      participantQty = Math.max(1, participantQty + delta);
+      const qtyEl = document.getElementById("calc-qty-display");
+      const totalEl = document.getElementById("calc-total-display");
+      if (qtyEl) qtyEl.textContent = participantQty;
+      if (totalEl) totalEl.textContent = formatRupiah(currentBookingItem.price * participantQty);
+    }
+
+    function submitBookingWhatsApp(event) {
+      event.preventDefault();
+      if (!currentBookingItem) return;
+
+      const guestName = document.getElementById("booking-guest-name")?.value || "-";
+      const date = document.getElementById("booking-date")?.value || "-";
+      const hotel = document.getElementById("booking-hotel")?.value || "Datang langsung ke lokasi";
+      const total = formatRupiah(currentBookingItem.price * participantQty);
+      const unitLabel = currentBookingItem.isPerBoat ? "Boat" : "Orang";
+
+      const message = [
+        `Halo *YOZ BALI WATERSPORT*! Saya ingin melakukan reservasi online:`,
+        ``,
+        `• *Pilihan:* ${currentBookingItem.title}`,
+        `• *Nama Pemesan:* ${guestName}`,
+        `• *Tanggal Bermain:* ${date}`,
+        `• *Jumlah:* ${participantQty} ${unitLabel}`,
+        `• *Hotel / Penjemputan:* ${hotel}`,
+        `• *Estimasi Total:* ${total}`,
+        ``,
+        `Mohon konfirmasi jadwal dan ketersediaannya. Terima kasih!`
+      ].join("\n");
+
+      closeModal("booking-modal");
+      openDirectWhatsApp(message);
+    }
+
+    // =========================================================================
+    // PENCARIAN CEPAT GLOBAL
+    // =========================================================================
+    function openSearchModal() {
+      const modal = document.getElementById("search-modal");
+      const input = document.getElementById("global-search-input");
+      if (!modal) return;
+      modal.classList.remove("hidden");
+      runGlobalSearch("");
+      setTimeout(() => {
+        if (input) input.focus();
+      }, 80);
+    }
+
+    function runGlobalSearch(query) {
+      const resultsEl = document.getElementById("global-search-results");
+      if (!resultsEl) return;
+
+      const q = query.trim().toLowerCase();
+      const matchedPkgs = PAKET_WATERSPORT_DATA.filter(
+        (p) => !q || p.title.toLowerCase().includes(q) || p.activities.some((a) => a.toLowerCase().includes(q))
+      ).slice(0, 5);
+
+      const matchedSingles = WATERSPORT_SATUAN_DATA.filter(
+        (s) => !q || s.title.toLowerCase().includes(q) || s.description.toLowerCase().includes(q)
+      ).slice(0, 5);
+
+      if (matchedPkgs.length === 0 && matchedSingles.length === 0) {
+        resultsEl.innerHTML = `<p class="text-center text-xs text-[#4A5D5E] py-6">Tidak ada paket atau wahana yang cocok dengan "${query}".</p>`;
+        return;
+      }
+
+      const pkgRows = matchedPkgs
+        .map(
+          (p) => `
+          <button onclick="closeModal('search-modal'); openItemModalById('${p.id}');" class="w-full text-left p-3 rounded-xl hover:bg-[#F7FAF9] border border-slate-100 flex items-center justify-between gap-3 transition-colors">
+            <div>
+              <span class="text-[10px] font-bold uppercase text-[#5A9338]">Paket Hemat</span>
+              <p class="font-bold text-sm text-[#082425]">${p.title}</p>
+              <p class="text-[11px] text-[#4A5D5E]">${p.activities.join(" • ")}</p>
+            </div>
+            <span class="font-serif font-bold text-sm text-[#082425] shrink-0">${p.priceLabel}</span>
+          </button>
+        `
+        )
+        .join("");
+
+      const singleRows = matchedSingles
+        .map(
+          (s) => `
+          <button onclick="closeModal('search-modal'); openItemModalById('${s.id}');" class="w-full text-left p-3 rounded-xl hover:bg-[#F7FAF9] border border-slate-100 flex items-center justify-between gap-3 transition-colors">
+            <div>
+              <span class="text-[10px] font-bold uppercase text-[#082425]/60">Wahana Satuan &bull; ${s.duration}</span>
+              <p class="font-bold text-sm text-[#082425]">${s.title}</p>
+            </div>
+            <span class="font-serif font-bold text-sm text-[#5A9338] shrink-0">${s.priceLabel}</span>
+          </button>
+        `
+        )
+        .join("");
+
+      resultsEl.innerHTML = `<div class="space-y-2">${pkgRows}${singleRows}</div>`;
+    }
+
+    // =========================================================================
+    // LAMAN KHUSUS ADMIN (ADMIN CMS PORTAL)
+    // =========================================================================
+    function openAdminAccess() {
+      if (isAdminAuthenticated) {
+        openAdminPortal();
+        return;
+      }
+      const loginModal = document.getElementById("admin-login-modal");
+      const errEl = document.getElementById("admin-login-error");
+      const passInput = document.getElementById("admin-password-input");
+      if (errEl) errEl.classList.add("hidden");
+      if (passInput) passInput.value = "";
+      if (loginModal) loginModal.classList.remove("hidden");
+      setTimeout(() => {
+        if (passInput) passInput.focus();
+      }, 80);
+    }
+
+    function handleAdminLogin(event) {
+      event.preventDefault();
+      const passInput = document.getElementById("admin-password-input");
+      const errEl = document.getElementById("admin-login-error");
+      const entered = passInput ? passInput.value : "";
+
+      if (entered === SITE_CONFIG.adminPassword) {
+        isAdminAuthenticated = true;
+        closeModal("admin-login-modal");
+        openAdminPortal();
+        showToast("Berhasil masuk ke Laman Admin YOZ BALI WATERSPORT.");
+      } else {
+        if (errEl) errEl.classList.remove("hidden");
+      }
+    }
+
+    function openAdminPortal() {
+      const portal = document.getElementById("admin-portal");
+      if (!portal) return;
+      portal.classList.remove("hidden");
+      document.body.classList.add("overflow-hidden");
+      switchAdminTab(activeAdminTab);
+    }
+
+    function exitAdminPortal() {
+      const portal = document.getElementById("admin-portal");
+      if (portal) portal.classList.add("hidden");
+      document.body.classList.remove("overflow-hidden");
+      applySiteContentToDom();
+      renderPackages();
+      renderSingles();
+      renderWhyChooseUs();
+      renderFaq();
+    }
+
+    function logoutAdmin() {
+      isAdminAuthenticated = false;
+      exitAdminPortal();
+      showToast("Anda telah keluar dari Laman Admin.");
+    }
+
+    function switchAdminTab(tab) {
+      activeAdminTab = tab;
+      document.querySelectorAll(".admin-tab-btn").forEach((btn) => {
+        const isCurrent = btn.getAttribute("data-admin-tab") === tab;
+        btn.className = isCurrent
+          ? "admin-tab-btn active flex items-center gap-2.5 px-4 py-3 rounded-xl text-xs sm:text-sm font-bold bg-[#082425] text-white text-left transition-all"
+          : "admin-tab-btn flex items-center gap-2.5 px-4 py-3 rounded-xl text-xs sm:text-sm font-semibold text-[#4A5D5E] hover:bg-slate-100 text-left transition-all";
+      });
+      renderAdminWorkspace();
+    }
+
+    function handleAdminImageUpload(event, onLoaded) {
+      const file = event.target.files && event.target.files[0];
+      if (!file) return;
+      const reader = new FileReader();
+      reader.onload = function (e) {
+        const img = new Image();
+        img.onload = function () {
+          const canvas = document.createElement("canvas");
+          const maxWidth = 1000;
+          const scale = img.width > maxWidth ? maxWidth / img.width : 1;
+          canvas.width = img.width * scale;
+          canvas.height = img.height * scale;
+          const ctx = canvas.getContext("2d");
+          ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+          const compressedDataUrl = canvas.toDataURL("image/jpeg", 0.8);
+          onLoaded(compressedDataUrl);
+          saveAdminDraft(false);
+          showToast("Foto berhasil diunggah & diperbarui!");
+        };
+        img.src = e.target.result;
+      };
+      reader.readAsDataURL(file);
+    }
+
+    function renderAdminWorkspace() {
+      const ws = document.getElementById("admin-workspace");
+      if (!ws) return;
+
+      if (activeAdminTab === "hero") {
+        ws.innerHTML = `
+          <div class="max-w-4xl space-y-6">
+            <div>
+              <h3 class="font-serif font-bold text-2xl text-[#082425]">1. Edit Hero Banner &amp; Kontak WhatsApp</h3>
+              <p class="text-xs text-[#4A5D5E] mt-1">Ubah gambar latar utama, judul halaman depan, keterangan antar-jemput, dan nomor WhatsApp tujuan booking.</p>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 space-y-4 shadow-sm">
+              <h4 class="font-bold text-sm text-[#082425] border-b border-slate-100 pb-2">Gambar Latar Hero</h4>
+              <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                <img src="${SITE_CONTENT.heroImage}" class="w-40 h-24 object-cover rounded-xl border border-slate-200" />
+                <div class="flex-1 space-y-2 w-full">
+                  <input type="text" value="${SITE_CONTENT.heroImage}" oninput="SITE_CONTENT.heroImage=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" placeholder="URL Gambar Hero..." />
+                  <label class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#082425] text-white text-xs font-semibold cursor-pointer hover:bg-[#0E3638]">
+                    <i data-lucide="upload" class="w-3.5 h-3.5 text-[#9EE267]"></i>
+                    <span>Pilih Foto dari Perangkat</span>
+                    <input type="file" accept="image/*" class="hidden" onchange="handleAdminImageUpload(event, (url) => { SITE_CONTENT.heroImage = url; renderAdminWorkspace(); })" />
+                  </label>
+                </div>
+              </div>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 space-y-4 shadow-sm">
+              <h4 class="font-bold text-sm text-[#082425] border-b border-slate-100 pb-2">Teks Judul &amp; Subjudul Hero</h4>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold mb-1">Eyebrow Atas</label>
+                  <input type="text" value="${SITE_CONTENT.heroEyebrow}" oninput="SITE_CONTENT.heroEyebrow=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">Judul Baris 1</label>
+                  <input type="text" value="${SITE_CONTENT.heroTitle1}" oninput="SITE_CONTENT.heroTitle1=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">Judul Kaligrafi Hijau</label>
+                  <input type="text" value="${SITE_CONTENT.heroTitleScript}" oninput="SITE_CONTENT.heroTitleScript=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">Judul Baris 3</label>
+                  <input type="text" value="${SITE_CONTENT.heroTitle2}" oninput="SITE_CONTENT.heroTitle2=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                </div>
+              </div>
+              <div>
+                <label class="block text-xs font-bold mb-1">Deskripsi Hero</label>
+                <textarea rows="3" oninput="SITE_CONTENT.heroSubtitle=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs">${SITE_CONTENT.heroSubtitle}</textarea>
+              </div>
+              <div>
+                <label class="block text-xs font-bold mb-1">Keterangan Gratis Antar Jemput</label>
+                <input type="text" value="${SITE_CONTENT.heroShuttle}" oninput="SITE_CONTENT.heroShuttle=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+              </div>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 space-y-4 shadow-sm">
+              <h4 class="font-bold text-sm text-[#082425] border-b border-slate-100 pb-2">Kontak WhatsApp &amp; Lokasi</h4>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block text-xs font-bold mb-1">Nomor WhatsApp (Format 628...)</label>
+                  <input type="text" value="${SITE_CONFIG.whatsappNumber}" oninput="SITE_CONFIG.whatsappNumber=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">Tampilan Nomor di Footer</label>
+                  <input type="text" value="${SITE_CONFIG.whatsappDisplay}" oninput="SITE_CONFIG.whatsappDisplay=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">Alamat Lokasi</label>
+                  <input type="text" value="${SITE_CONFIG.address}" oninput="SITE_CONFIG.address=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">Jam Operasional</label>
+                  <input type="text" value="${SITE_CONFIG.operatingHours}" oninput="SITE_CONFIG.operatingHours=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (activeAdminTab === "packages") {
+        const pkg = PAKET_WATERSPORT_DATA.find((p) => p.id === selectedAdminPkgId) || PAKET_WATERSPORT_DATA[0];
+        if (pkg) selectedAdminPkgId = pkg.id;
+
+        ws.innerHTML = `
+          <div class="max-w-5xl space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 class="font-serif font-bold text-2xl text-[#082425]">2. Kelola Paket Watersport (${PAKET_WATERSPORT_DATA.length} Paket)</h3>
+                <p class="text-xs text-[#4A5D5E] mt-1">Pilih paket untuk mengganti gambar banner, harga, badge promo, atau daftar wahana di dalamnya.</p>
+              </div>
+              <button onclick="addNewPackageAdmin()" class="px-4 py-2.5 rounded-full bg-[#082425] text-[#9EE267] font-bold text-xs flex items-center gap-1.5">
+                <i data-lucide="plus" class="w-4 h-4"></i>
+                <span>Tambah Paket Baru</span>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+              <!-- Daftar Paket -->
+              <div class="lg:col-span-4 bg-white border border-slate-200 rounded-2xl p-3 space-y-1.5 max-h-[65vh] overflow-y-auto">
+                ${PAKET_WATERSPORT_DATA.map(
+                  (item) => `
+                  <button onclick="selectedAdminPkgId='${item.id}'; renderAdminWorkspace();" class="w-full text-left p-3 rounded-xl flex items-center justify-between gap-2 text-xs transition-colors ${item.id === selectedAdminPkgId ? "bg-[#082425] text-white font-bold" : "hover:bg-slate-100 text-[#082425]"}">
+                    <span class="truncate">${item.title}</span>
+                    <span class="${item.id === selectedAdminPkgId ? "text-[#9EE267]" : "text-[#5A9338] font-bold"}">${item.priceLabel}</span>
+                  </button>
+                `
+                ).join("")}
+              </div>
+
+              <!-- Form Editor Paket Terpilih -->
+              <div class="lg:col-span-8 bg-white border border-slate-200 rounded-2xl p-6 space-y-4 shadow-sm">
+                <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+                  <h4 class="font-bold text-base text-[#082425]">Edit: ${pkg.title}</h4>
+                  ${PAKET_WATERSPORT_DATA.length > 1 ? `<button onclick="deletePackageAdmin('${pkg.id}')" class="text-xs text-red-600 hover:underline font-semibold">Hapus Paket</button>` : ""}
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                  <img src="${pkg.image}" class="w-40 h-24 object-cover rounded-xl border border-slate-200" />
+                  <div class="flex-1 space-y-2 w-full">
+                    <label class="block text-xs font-bold">URL Foto Paket</label>
+                    <input type="text" value="${pkg.image}" oninput="updateCurrentPkg('image', this.value)" class="w-full px-3.5 py-2 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                    <label class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#082425] text-white text-xs font-semibold cursor-pointer">
+                      <i data-lucide="camera" class="w-3.5 h-3.5 text-[#9EE267]"></i>
+                      <span>Upload Foto Paket</span>
+                      <input type="file" accept="image/*" class="hidden" onchange="handleAdminImageUpload(event, (url) => { updateCurrentPkg('image', url); renderAdminWorkspace(); })" />
+                    </label>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold mb-1">Nama Paket</label>
+                    <input type="text" value="${pkg.title}" oninput="updateCurrentPkg('title', this.value)" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold mb-1">Label Badge (Kosongkan jika tidak perlu)</label>
+                    <input type="text" value="${pkg.badge || ""}" oninput="updateCurrentPkg('badge', this.value)" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" placeholder="Contoh: Terlaris / Populer" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold mb-1">Harga Angka (Untuk Kalkulator)</label>
+                    <input type="number" value="${pkg.price}" oninput="updateCurrentPkg('price', Number(this.value))" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold mb-1">Tampilan Label Harga</label>
+                    <input type="text" value="${pkg.priceLabel}" oninput="updateCurrentPkg('priceLabel', this.value)" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" placeholder="Contoh: Rp275rb" />
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold mb-1">Daftar Wahana (Pisahkan per baris)</label>
+                  <textarea rows="4" oninput="updateCurrentPkgActivities(this.value)" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs">${pkg.activities.join("\n")}</textarea>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold mb-1">Keterangan Fasilitas Paket</label>
+                  <input type="text" value="${pkg.note}" oninput="updateCurrentPkg('note', this.value)" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (activeAdminTab === "singles") {
+        const single = WATERSPORT_SATUAN_DATA.find((s) => s.id === selectedAdminSingleId) || WATERSPORT_SATUAN_DATA[0];
+        if (single) selectedAdminSingleId = single.id;
+
+        ws.innerHTML = `
+          <div class="max-w-5xl space-y-6">
+            <div class="flex flex-wrap items-center justify-between gap-3">
+              <div>
+                <h3 class="font-serif font-bold text-2xl text-[#082425]">3. Kelola Watersport Satuan (${WATERSPORT_SATUAN_DATA.length} Wahana)</h3>
+                <p class="text-xs text-[#4A5D5E] mt-1">Ubah foto wahana, durasi bermain, deskripsi, maupun harga online satuan.</p>
+              </div>
+              <button onclick="addNewSingleAdmin()" class="px-4 py-2.5 rounded-full bg-[#082425] text-[#9EE267] font-bold text-xs flex items-center gap-1.5">
+                <i data-lucide="plus" class="w-4 h-4"></i>
+                <span>Tambah Wahana Satuan</span>
+              </button>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6">
+              <div class="lg:col-span-4 bg-white border border-slate-200 rounded-2xl p-3 space-y-1.5 max-h-[65vh] overflow-y-auto">
+                ${WATERSPORT_SATUAN_DATA.map(
+                  (item) => `
+                  <button onclick="selectedAdminSingleId='${item.id}'; renderAdminWorkspace();" class="w-full text-left p-3 rounded-xl flex items-center justify-between gap-2 text-xs transition-colors ${item.id === selectedAdminSingleId ? "bg-[#082425] text-white font-bold" : "hover:bg-slate-100 text-[#082425]"}">
+                    <span class="truncate">${item.title}</span>
+                    <span class="${item.id === selectedAdminSingleId ? "text-[#9EE267]" : "text-[#5A9338] font-bold"}">${item.priceLabel}</span>
+                  </button>
+                `
+                ).join("")}
+              </div>
+
+              <div class="lg:col-span-8 bg-white border border-slate-200 rounded-2xl p-6 space-y-4 shadow-sm">
+                <div class="flex items-center justify-between border-b border-slate-100 pb-3">
+                  <h4 class="font-bold text-base text-[#082425]">Edit Wahana: ${single.title}</h4>
+                  ${WATERSPORT_SATUAN_DATA.length > 1 ? `<button onclick="deleteSingleAdmin('${single.id}')" class="text-xs text-red-600 hover:underline font-semibold">Hapus Wahana</button>` : ""}
+                </div>
+
+                <div class="flex flex-col sm:flex-row items-start sm:items-center gap-4">
+                  <img src="${single.image}" class="w-40 h-24 object-cover rounded-xl border border-slate-200" />
+                  <div class="flex-1 space-y-2 w-full">
+                    <label class="block text-xs font-bold">URL Foto Wahana</label>
+                    <input type="text" value="${single.image}" oninput="updateCurrentSingle('image', this.value)" class="w-full px-3.5 py-2 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                    <label class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-[#082425] text-white text-xs font-semibold cursor-pointer">
+                      <i data-lucide="camera" class="w-3.5 h-3.5 text-[#9EE267]"></i>
+                      <span>Upload Foto Wahana</span>
+                      <input type="file" accept="image/*" class="hidden" onchange="handleAdminImageUpload(event, (url) => { updateCurrentSingle('image', url); renderAdminWorkspace(); })" />
+                    </label>
+                  </div>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                  <div>
+                    <label class="block text-xs font-bold mb-1">Nama Wahana</label>
+                    <input type="text" value="${single.title}" oninput="updateCurrentSingle('title', this.value)" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold mb-1">Durasi Permainan</label>
+                    <input type="text" value="${single.duration}" oninput="updateCurrentSingle('duration', this.value)" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold mb-1">Harga Angka (Untuk Kalkulator)</label>
+                    <input type="number" value="${single.price}" oninput="updateCurrentSingle('price', Number(this.value))" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                  </div>
+                  <div>
+                    <label class="block text-xs font-bold mb-1">Label Harga Tampil</label>
+                    <input type="text" value="${single.priceLabel}" oninput="updateCurrentSingle('priceLabel', this.value)" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                  </div>
+                </div>
+
+                <div>
+                  <label class="block text-xs font-bold mb-1">Deskripsi Wahana</label>
+                  <textarea rows="3" oninput="updateCurrentSingle('description', this.value)" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs">${single.description}</textarea>
+                </div>
+              </div>
+            </div>
+          </div>
+        `;
+      } else if (activeAdminTab === "about") {
+        ws.innerHTML = `
+          <div class="max-w-4xl space-y-6">
+            <div>
+              <h3 class="font-serif font-bold text-2xl text-[#082425]">4. Tentang Kami &amp; Keunggulan Layanan</h3>
+              <p class="text-xs text-[#4A5D5E] mt-1">Sesuaikan profil perusahaan, foto dokumentasi, dan 4 poin keunggulan layanan.</p>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 space-y-4 shadow-sm">
+              <div>
+                <label class="block text-xs font-bold mb-1">Judul Tentang Kami</label>
+                <input type="text" value="${SITE_CONTENT.aboutTitle}" oninput="SITE_CONTENT.aboutTitle=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+              </div>
+              <div>
+                <label class="block text-xs font-bold mb-1">Paragraf 1</label>
+                <textarea rows="3" oninput="SITE_CONTENT.aboutP1=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs">${SITE_CONTENT.aboutP1}</textarea>
+              </div>
+              <div>
+                <label class="block text-xs font-bold mb-1">Paragraf 2</label>
+                <textarea rows="3" oninput="SITE_CONTENT.aboutP2=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs">${SITE_CONTENT.aboutP2}</textarea>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
+                <div>
+                  <label class="block text-xs font-bold mb-1">URL Foto Galeri 1</label>
+                  <input type="text" value="${SITE_CONTENT.aboutImg1}" oninput="SITE_CONTENT.aboutImg1=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                </div>
+                <div>
+                  <label class="block text-xs font-bold mb-1">URL Foto Galeri 2</label>
+                  <input type="text" value="${SITE_CONTENT.aboutImg2}" oninput="SITE_CONTENT.aboutImg2=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs" />
+                </div>
+              </div>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              ${SITE_CONTENT.whyChooseUs
+                .map(
+                  (w, idx) => `
+                <div class="bg-white border border-slate-200 rounded-2xl p-5 space-y-2.5 shadow-sm">
+                  <span class="text-[11px] font-bold text-[#5A9338]">Keunggulan #${idx + 1}</span>
+                  <input type="text" value="${w.title}" oninput="SITE_CONTENT.whyChooseUs[${idx}].title=this.value; saveAdminDraft(false);" class="w-full px-3 py-2 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs font-bold" />
+                  <textarea rows="2" oninput="SITE_CONTENT.whyChooseUs[${idx}].desc=this.value; saveAdminDraft(false);" class="w-full px-3 py-2 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs">${w.desc}</textarea>
+                </div>
+              `
+                )
+                .join("")}
+            </div>
+          </div>
+        `;
+      } else if (activeAdminTab === "faq") {
+        ws.innerHTML = `
+          <div class="max-w-4xl space-y-6">
+            <div class="flex items-center justify-between">
+              <div>
+                <h3 class="font-serif font-bold text-2xl text-[#082425]">5. Kelola FAQ &amp; Teks Footer</h3>
+                <p class="text-xs text-[#4A5D5E] mt-1">Edit daftar pertanyaan yang sering diajukan pengunjung dan keterangan ajakan di footer.</p>
+              </div>
+              <button onclick="FAQ_DATA.push({q:'Pertanyaan Baru?', a:'Jawaban lengkap di sini.'}); saveAdminDraft(false); renderAdminWorkspace();" class="px-4 py-2.5 rounded-full bg-[#082425] text-[#9EE267] font-bold text-xs flex items-center gap-1.5">
+                <i data-lucide="plus" class="w-4 h-4"></i>
+                <span>Tambah FAQ</span>
+              </button>
+            </div>
+
+            <div class="space-y-4">
+              ${FAQ_DATA.map(
+                (faq, idx) => `
+                <div class="bg-white border border-slate-200 rounded-2xl p-5 space-y-2.5 shadow-sm">
+                  <div class="flex items-center justify-between">
+                    <span class="text-xs font-bold text-[#5A9338]">Pertanyaan #${idx + 1}</span>
+                    ${FAQ_DATA.length > 1 ? `<button onclick="FAQ_DATA.splice(${idx}, 1); saveAdminDraft(false); renderAdminWorkspace();" class="text-xs text-red-600 font-semibold">Hapus</button>` : ""}
+                  </div>
+                  <input type="text" value="${faq.q}" oninput="FAQ_DATA[${idx}].q=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs font-bold" />
+                  <textarea rows="3" oninput="FAQ_DATA[${idx}].a=this.value; saveAdminDraft(false);" class="w-full px-3.5 py-2 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs">${faq.a}</textarea>
+                </div>
+              `
+              ).join("")}
+            </div>
+          </div>
+        `;
+      } else if (activeAdminTab === "settings") {
+        ws.innerHTML = `
+          <div class="max-w-2xl space-y-6">
+            <div>
+              <h3 class="font-serif font-bold text-2xl text-[#082425]">6. Keamanan Admin &amp; Publikasi Permanen</h3>
+              <p class="text-xs text-[#4A5D5E] mt-1">Ganti kata sandi login Admin atau unduh file HTML final yang sudah berisi seluruh perubahan Anda.</p>
+            </div>
+
+            <div class="bg-white border border-slate-200 rounded-2xl p-6 space-y-4 shadow-sm">
+              <h4 class="font-bold text-sm text-[#082425]">Ubah Kata Sandi Admin</h4>
+              <div class="flex flex-col sm:flex-row gap-3">
+                <input type="text" id="new-admin-pass-input" value="${SITE_CONFIG.adminPassword}" class="flex-1 px-4 py-2.5 rounded-xl bg-[#F7FAF9] border border-slate-300 text-xs font-mono" />
+                <button onclick="const v=document.getElementById('new-admin-pass-input').value.trim(); if(v){ SITE_CONFIG.adminPassword=v; saveAdminDraft(true); }" class="px-5 py-2.5 rounded-full bg-[#082425] text-[#9EE267] font-bold text-xs">
+                  Simpan Sandi Baru
+                </button>
+              </div>
+            </div>
+
+            <div class="bg-[#082425] text-white rounded-2xl p-6 space-y-3">
+              <h4 class="font-serif font-bold text-lg text-[#9EE267]">Cara Menyimpan Perubahan Secara Permanen</h4>
+              <p class="text-xs text-[#C4D4D4] leading-relaxed">
+                Karena website ini bersifat 100% statis tanpa database, setiap perubahan yang Anda buat di Laman Admin tersimpan otomatis di browser ini. Untuk menerapkannya ke seluruh pengunjung online, klik tombol <strong>Download HTML Permanen</strong> di pojok kanan atas, lalu unggah file <code>index.html</code> tersebut ke hosting Anda.
+              </p>
+              <div class="pt-2 flex flex-wrap gap-3">
+                <button onclick="exportStaticHtmlFile()" class="px-5 py-2.5 rounded-full bg-[#9EE267] text-[#082425] font-bold text-xs flex items-center gap-2">
+                  <i data-lucide="download" class="w-4 h-4"></i>
+                  <span>Download index.html Sekarang</span>
+                </button>
+                <button onclick="resetAllToDefault()" class="px-5 py-2.5 rounded-full bg-red-500/20 hover:bg-red-500 text-red-200 hover:text-white font-semibold text-xs">
+                  Reset ke Pengaturan Awal
+                </button>
+              </div>
+            </div>
+          </div>
+        `;
+      }
+
+      if (window.lucide) lucide.createIcons();
+    }
+
+    function updateCurrentPkg(field, val) {
+      const pkg = PAKET_WATERSPORT_DATA.find((p) => p.id === selectedAdminPkgId);
+      if (!pkg) return;
+      pkg[field] = val;
+      saveAdminDraft(false);
+    }
+
+    function updateCurrentPkgActivities(text) {
+      const pkg = PAKET_WATERSPORT_DATA.find((p) => p.id === selectedAdminPkgId);
+      if (!pkg) return;
+      pkg.activities = text
+        .split("\n")
+        .map((line) => line.trim())
+        .filter(Boolean);
+      saveAdminDraft(false);
+    }
+
+    function addNewPackageAdmin() {
+      const newId = "pkg-" + Date.now();
+      PAKET_WATERSPORT_DATA.push({
+        id: newId,
+        title: `Paket Watersport ${PAKET_WATERSPORT_DATA.length + 1}`,
+        badge: "Baru",
+        price: 350000,
+        priceLabel: "Rp350rb",
+        unit: "/orang",
+        categories: ["Populer"],
+        image: "https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=800&q=80",
+        activities: ["Parasailing Adventure", "Banana Boat", "Jet Ski (With Instructor)"],
+        note: "Gratis antar & jemput (Min. booking 2 orang) include loker, instruktur & asuransi."
+      });
+      selectedAdminPkgId = newId;
+      saveAdminDraft(true);
+      renderAdminWorkspace();
+    }
+
+    function deletePackageAdmin(id) {
+      const idx = PAKET_WATERSPORT_DATA.findIndex((p) => p.id === id);
+      if (idx !== -1) {
+        PAKET_WATERSPORT_DATA.splice(idx, 1);
+        selectedAdminPkgId = PAKET_WATERSPORT_DATA[0]?.id || "";
+        saveAdminDraft(true);
+        renderAdminWorkspace();
+      }
+    }
+
+    function updateCurrentSingle(field, val) {
+      const item = WATERSPORT_SATUAN_DATA.find((s) => s.id === selectedAdminSingleId);
+      if (!item) return;
+      item[field] = val;
+      saveAdminDraft(false);
+    }
+
+    function addNewSingleAdmin() {
+      const newId = "single-" + Date.now();
+      WATERSPORT_SATUAN_DATA.push({
+        id: newId,
+        title: "Wahana Watersport Baru",
+        duration: "15 Menit",
+        price: 150000,
+        priceLabel: "Rp150rb",
+        unit: "/orang",
+        isPerBoat: false,
+        category: "Seru Berkelompok",
+        description: "Aktivitas seru di Tanjung Benoa Bali bersama instruktur berpengalaman.",
+        image: "https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=800&q=80"
+      });
+      selectedAdminSingleId = newId;
+      saveAdminDraft(true);
+      renderAdminWorkspace();
+    }
+
+    function deleteSingleAdmin(id) {
+      const idx = WATERSPORT_SATUAN_DATA.findIndex((s) => s.id === id);
+      if (idx !== -1) {
+        WATERSPORT_SATUAN_DATA.splice(idx, 1);
+        selectedAdminSingleId = WATERSPORT_SATUAN_DATA[0]?.id || "";
+        saveAdminDraft(true);
+        renderAdminWorkspace();
+      }
+    }
+
+    function saveAdminDraft(notify) {
+      try {
+        const payload = {
+          config: SITE_CONFIG,
+          content: SITE_CONTENT,
+          packages: PAKET_WATERSPORT_DATA,
+          singles: WATERSPORT_SATUAN_DATA,
+          faq: FAQ_DATA
+        };
+        localStorage.setItem(ADMIN_STORAGE_KEY, JSON.stringify(payload));
+        applySiteContentToDom();
+        renderPackages();
+        renderSingles();
+        renderWhyChooseUs();
+        renderFaq();
+        if (notify) showToast("Perubahan berhasil diterapkan ke website!");
+      } catch (err) {
+        if (notify) showToast("Perubahan diterapkan di sesi aktif.");
+      }
+    }
+
+    function loadAdminDraft() {
+      try {
+        const raw = localStorage.getItem(ADMIN_STORAGE_KEY);
+        if (!raw) return;
+        const parsed = JSON.parse(raw);
+        if (parsed.config) Object.assign(SITE_CONFIG, parsed.config);
+        if (parsed.content) Object.assign(SITE_CONTENT, parsed.content);
+        if (Array.isArray(parsed.packages) && parsed.packages.length > 0) {
+          PAKET_WATERSPORT_DATA.splice(0, PAKET_WATERSPORT_DATA.length, ...parsed.packages);
+        }
+        if (Array.isArray(parsed.singles) && parsed.singles.length > 0) {
+          WATERSPORT_SATUAN_DATA.splice(0, WATERSPORT_SATUAN_DATA.length, ...parsed.singles);
+        }
+        if (Array.isArray(parsed.faq) && parsed.faq.length > 0) {
+          FAQ_DATA.splice(0, FAQ_DATA.length, ...parsed.faq);
+        }
+      } catch (e) {
+        // Abaikan jika penyimpanan lokal tidak tersedia
+      }
+    }
+
+    function resetAllToDefault() {
+      localStorage.removeItem(ADMIN_STORAGE_KEY);
+      window.location.reload();
+    }
+
+    function exportStaticHtmlFile() {
+      const clone = document.documentElement.cloneNode(true);
+      const portalEl = clone.querySelector("#admin-portal");
+      if (portalEl) portalEl.classList.add("hidden");
+      const loginEl = clone.querySelector("#admin-login-modal");
+      if (loginEl) loginEl.classList.add("hidden");
+      const bodyEl = clone.querySelector("body");
+      if (bodyEl) bodyEl.classList.remove("overflow-hidden");
+
+      const dataInjectionScript = document.createElement("script");
+      dataInjectionScript.textContent =
+        "Object.assign(SITE_CONFIG, " +
+        JSON.stringify(SITE_CONFIG) +
+        ");\n" +
+        "Object.assign(SITE_CONTENT, " +
+        JSON.stringify(SITE_CONTENT) +
+        ");\n" +
+        "PAKET_WATERSPORT_DATA.splice(0, PAKET_WATERSPORT_DATA.length, ..." +
+        JSON.stringify(PAKET_WATERSPORT_DATA) +
+        ");\n" +
+        "WATERSPORT_SATUAN_DATA.splice(0, WATERSPORT_SATUAN_DATA.length, ..." +
+        JSON.stringify(WATERSPORT_SATUAN_DATA) +
+        ");\n" +
+        "FAQ_DATA.splice(0, FAQ_DATA.length, ..." +
+        JSON.stringify(FAQ_DATA) +
+        ");\n" +
+        "applySiteContentToDom(); renderPackages(); renderSingles(); renderWhyChooseUs(); renderFaq();";
+
+      if (bodyEl) bodyEl.appendChild(dataInjectionScript);
+
+      const finalHtml = "<!DOCTYPE html>\n" + clone.outerHTML;
+      const blob = new Blob([finalHtml], { type: "text/html;charset=utf-8" });
+      const url = URL.createObjectURL(blob);
+      const a = document.createElement("a");
+      a.href = url;
+      a.download = "index.html";
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      URL.revokeObjectURL(url);
+      showToast("File index.html permanen berhasil diunduh!");
+    }
+
+    // =========================================================================
+    // INISIALISASI HALAMAN SAAT DOM SIAP
+    // =========================================================================
+    document.addEventListener("DOMContentLoaded", () => {
+      loadAdminDraft();
+      applySiteContentToDom();
+      renderPackages();
+      renderSingles();
+      renderWhyChooseUs();
+      renderFaq();
+      updateWishlistBadge();
+
+      // Efek Navbar Solid saat halaman di-scroll
+      const navbar = document.getElementById("main-navbar");
+      window.addEventListener("scroll", () => {
+        if (!navbar) return;
+        if (window.scrollY > 40) {
+          navbar.classList.remove("bg-transparent", "py-4");
+          navbar.classList.add("bg-[#082425]/95", "backdrop-blur-md", "shadow-lg", "py-3", "border-b", "border-white/10");
+        } else {
+          navbar.classList.add("bg-transparent", "py-4");
+          navbar.classList.remove("bg-[#082425]/95", "backdrop-blur-md", "shadow-lg", "py-3", "border-b", "border-white/10");
+        }
+      });
+
+      // Buka modal login Admin otomatis jika URL memiliki #admin
+      if (window.location.hash === "#admin") {
+        openAdminAccess();
+      }
+
+      // Tutup modal saat klik area luar atau tombol Escape
+      ["booking-modal", "search-modal", "wishlist-modal", "admin-login-modal"].forEach((id) => {
+        const el = document.getElementById(id);
+        if (el) {
+          el.addEventListener("click", (e) => {
+            if (e.target === el) closeModal(id);
+          });
+        }
+      });
+
+      document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape") {
+          ["booking-modal", "search-modal", "wishlist-modal", "admin-login-modal"].forEach(closeModal);
+        }
+      });
+
+      if (window.lucide) lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
